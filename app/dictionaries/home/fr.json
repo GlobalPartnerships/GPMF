@@ -1,168 +1,163 @@
 {
   "hero": {
-    "eyebrow": "Stratégie Mondiale · Est. 2019",
-    "headlinePart1": "Naviguer\nla complexité mondiale avec",
-    "headlineAccent": "intelligence stratégique",
-    "headlinePart3": "et précision.",
-    "description": "GPMF fournit les outils sophistiqués et le conseil requis pour les entreprises qui exigent la précision dans chaque marché — et la patience dans chaque partenariat.",
-    "ctaPrimary": "Plans Stratégiques",
-    "ctaSecondary": "Diagnostic Gratuit",
+    "eyebrow": "Le Pont Transatlantique · Europe ⇄ Amérique Latine",
+    "headlinePart1": "Nous connectons et gouvernons",
+    "headlineAccent": "l'expansion technologique",
+    "headlinePart3": "entre l'Europe et l'Amérique Latine.",
+    "description": "Structuration de canaux commerciaux pour les fabricants industriels européens et sélection de partenariats technologiques exclusifs pour les entreprises leaders en Amérique du Sud, selon une gouvernance stricte Zéro Défaut.",
+    "ctaPrimary": "Planifier un Diagnostic Stratégique",
+    "ctaSecondary": "Découvrir les 3 Mandats",
     "stats": [
       {
-        "value": "10+",
-        "label": "Ans\nd'expérience"
+        "value": "€30M+",
+        "label": "Écosystème Européen\nAgrifoodTEF & R&D"
       },
       {
-        "value": "12",
-        "label": "Consultants\nseniors"
+        "value": ">140 k€",
+        "label": "Nouveaux Services\nIndustriels (INRAE)"
       },
       {
-        "value": "3",
-        "label": "Bureaux\nmondiaux"
+        "value": "7 Ans",
+        "label": "100% Zéro Défaut\nd'Audit Fiduciaire"
       }
     ],
     "regions": [
-      "Amérique du Nord",
-      "Amérique latine",
-      "Europe"
+      "Clermont-Ferrand",
+      "Bogotá",
+      "Montréal"
     ],
-    "ratingLabel": "Opérations actives dans trois régions",
-    "verticalCaption": "Édition N°XII — Bulletin Trimestriel"
+    "ratingLabel": "Architecture 3 Nœuds · Europe ⇄ LATAM",
+    "verticalCaption": "Standard Fiduciaire · Zéro Défaut"
   },
   "trustedBy": {
-    "label": "Notre Expérience",
-    "description": "Rigueur technique, opérationnelle et financière soutenue par des organisations mondiales de premier plan.",
+    "label": "Références Vérifiables",
+    "description": "Rigueur opérationnelle et diplomatie d'affaires validées par des acteurs majeurs :",
     "brands": [
-      "Colciencias",
-      "INRAE (Fr)",
-      "CEMarin",
-      "AgriFoodTEF",
-      "DAAD (DE)",
-      "Universidad Nacional de Colombia"
+      "Institut National de Recherche pour l'Agriculture (INRAE)",
+      "Projet Européen AgrifoodTEF (IA & Robotique)",
+      "Ministère Fédéral Allemand de la Recherche (BMBF)",
+      "Office Allemand d'Échanges Universitaires (DAAD)",
+      "Réseau Technologique ChileTec",
+      "Pôle AgroTechnoPôle de Clermont-Ferrand"
     ]
   },
   "principles": {
-    "eyebrow": "Notre Pratique",
-    "headline": "Trois services",
-    "headlineAccent": "qui propulsent nos partenaires au-delà des frontières.",
+    "eyebrow": "Les 3 Mandats",
+    "headline": "Trois axes stratégiques",
+    "headlineAccent": "pour opérer entre l'Europe et l'Amérique Latine.",
     "items": [
       {
         "number": "01",
-        "title": "Internationalisation et Alliances Stratégiques",
-        "description": "Nous aidons les entreprises à se développer et à réussir leur soft landing entre l'Europe et l'Amérique latine, en bâtissant des alliances solides et en transformant la friction culturelle en avantage concurrentiel durable.",
+        "title": "Consortium Européen, Alliance R&D ou Levée d'Impact ?",
+        "description": "Nous validons la cohérence stratégique, la gouvernance sociétaire et l'éligibilité face aux guichets européens (develoPPP, Horizon Europe) ou fonds d'impact, afin que vos projets industriels et scientifiques passent les comités.",
         "deliverables": [
-          "Entrée sur le marché",
-          "Alliances stratégiques",
-          "Soft landing"
+          "Préparation Institutionnelle",
+          "Executive Brief Bilingue",
+          "Diplomatie C-Level"
         ]
       },
       {
         "number": "02",
-        "title": "Conseil en IA et Analytique",
-        "description": "Nous transformons des données éparses en décisions stratégiques pour les PME et ONG à fort potentiel — du diagnostic de maturité à l'architecture de données et l'automatisation.",
+        "title": "Ouvrir des Canaux Commerciaux ou Partenariats Tech (Europe ⇄ LATAM) ?",
+        "description": "Nous cartographions et pré-qualifions intégrateurs, distributeurs ou fabricants en France, en Allemagne et en LATAM, avec validation in-situ depuis Clermont-Ferrand et Bogotá, sans intermédiaires informels.",
         "deliverables": [
-          "Stratégie IA",
-          "Analytique de données",
-          "Automatisation"
+          "Partner Scouting In-Situ",
+          "Channel Setup Bilatéral",
+          "Due Diligence Commerciale"
         ]
       },
       {
         "number": "03",
-        "title": "Management Interculturel et Interdisciplinaire",
-        "description": "Nous renforçons la capacité de votre équipe à collaborer, innover et diriger dans des environnements globaux, en faisant de la diversité culturelle et technique votre plus grand atout.",
+        "title": "Besoin de Représentation Fractionnée & Continuité sur le Terrain ?",
+        "description": "Direction exécutive sur le terrain pour consolider comptes clés et alliances institutionnelles, avec gouvernance opérationnelle en structure Build-Operate-Transfer (BOT) et un standard audité Zéro Défaut.",
         "deliverables": [
-          "Formation d'équipes",
-          "Leadership",
-          "Culture"
+          "Direction Fractionnée",
+          "Gouvernance BOT & Données",
+          "Standard Zéro Défaut"
         ]
       }
     ]
   },
   "methodology": {
-    "eyebrow": "Méthodologie",
-    "headline": "Notre",
-    "headlineAccent": "spécialité.",
-    "description": "Quatre étapes délibérées que nous franchissons pour aider nos partenaires à comprendre, pénétrer et conquérir leurs marchés cibles — de la première évaluation à une livraison mesurable.",
+    "eyebrow": "Plan en 3 Étapes",
+    "headline": "Éliminer la",
+    "headlineAccent": "friction.",
+    "description": "Une méthodologie en trois phases pour valider votre thèse, auditer les contreparties sur le terrain et gouverner l'exécution bilatérale sans engagement à l'aveugle.",
     "steps": [
       {
         "number": "01",
-        "title": "Évaluer",
-        "description": "Plongée profonde dans votre position actuelle, le paysage du marché et l'environnement concurrentiel."
+        "title": "Préparation & Pré-Validation",
+        "description": "Phase 1 (2 à 3 semaines) : évaluation de la cohérence stratégique, de la gouvernance et de l'adéquation réelle face aux fonds, consortiums ou canaux cibles."
       },
       {
         "number": "02",
-        "title": "Stratégiser",
-        "description": "Appliquer des outils analytiques de haute fidélité pour cartographier opportunités, risques et voies de partenariat."
+        "title": "Partner Scouting & Due Diligence",
+        "description": "Audit direct sur le terrain de la contrepartie exacte — fabricants européens ou distributeurs leaders en LATAM — en validant la solvabilité technique et commerciale."
       },
       {
         "number": "03",
-        "title": "Exécuter",
-        "description": "Déployer notre réseau de partenaires locaux et ponts culturels pour ouvrir des marchés."
-      },
-      {
-        "number": "04",
-        "title": "Livrer",
-        "description": "Générer des résultats mesurables et une présence durable sur le marché pour une croissance pérenne."
+        "title": "Signature & Gouvernance Locale",
+        "description": "Co-conception des contrats de canal ou de représentation et pilotage de l'opération locale pour sécuriser les ventes et la conformité fiduciaire."
       }
     ],
     "quote": {
-      "text": "GPMF est la rare firme qui respecte votre entreprise comme un organisme vivant — pas un tableur. Après quinze ans dans le commerce international, je n'ai pas changé de partenaires. J'ai changé de perspective.",
-      "author": "— H. Marlowe, Directeur, ProColombia"
+      "text": "Nous ne sommes ni des courtiers ni des intermédiaires passifs. Nous opérons comme le pont fiduciaire qui aligne l'offre technologique européenne avec la demande consolidée d'Amérique Latine.",
+      "author": "— GPMF · Thèse Market Maker Transatlantique"
     }
   },
   "caseStudies": {
-    "eyebrow": "Travaux Sélectionnés",
-    "headline": "Cas de réussite.",
+    "eyebrow": "Références Auditées",
+    "headline": "Parcours vérifiable.",
     "cases": [
       {
         "number": "N° 01",
-        "category": "Entrée sur le marché · 2023",
-        "title": "Casa Normandia",
-        "description": "Une exploration d'entrée sur le marché et de pont culturel entre la Colombie et la France, exécutée sur neuf mois de collaboration stratégique.",
-        "cta": "Explorer le projet",
-        "link": "https://globalpartnerships.github.io/casa-normandia/index.html"
+        "category": "France / UE · INRAE & AgrifoodTEF",
+        "title": "AgroTechnoPôle & IA Agricole",
+        "description": "Pilotage de l'AgroTechnoPôle au sein du consortium européen AgrifoodTEF (€30M · Digital Europe / Horizon Europe en IA et Robotique agricole) et génération de >140 k€ de nouveaux services R&D avec l'industrie.",
+        "cta": "Voir les références",
+        "link": ""
       },
       {
         "number": "N° 02",
-        "category": "Santé · 2024",
-        "title": "Health Care Hospital",
-        "description": "Redéfinir la communication sanitaire internationale à travers un langage stratégique minimaliste et une grille opérationnelle rigoureuse.",
-        "cta": "Explorer le projet",
+        "category": "Allemagne · BMBF & DAAD",
+        "title": "Consortium Binational ColombiaCONNECT",
+        "description": "Direction dans l'allocation de €1.000.000 du BMBF avec JLU Giessen et Fraunhofer, et supervision de >€500.000 de fonds DAAD avec 100% de conformité et Zéro Défaut pendant 7 années consécutives.",
+        "cta": "Voir les références",
         "link": ""
       },
       {
         "number": "N° 03",
-        "category": "Stratégie · 2023",
-        "title": "The Art of Precision",
-        "description": "Un manifeste sur le conseil stratégique à l'ère de la transformation numérique — exécuté comme un engagement limité sur 3 marchés.",
-        "cta": "Explorer le projet",
+        "category": "Cône Sud · Corridor ChileTec",
+        "title": "Antenne Commerciale en Colombie",
+        "description": "Opération de la représentation commerciale en Colombie pour plus de 150 entreprises technologiques chiliennes, structurant des accords de co-delivery et d'expansion (Speaker, Horasis Global Summit 2026).",
+        "cta": "Voir les références",
         "link": ""
       }
     ]
   },
   "legacy": {
-    "eyebrow": "Commencer",
-    "headline": "Rejoignez le",
-    "headlineAccent": "héritage.",
-    "description": "Entrez dans un partenariat où votre vision est traitée avec la révérence qu'elle mérite. Rejoignez un cercle exclusif d'entreprises transformant l'ambition en présence internationale durable.",
-    "ctaPlaceholder": "votre@email.com",
-    "ctaButton": "Commencer",
-    "note": "Invitations ouvertes trimestriellement · Acceptant actuellement les soumissions de printemps",
+    "eyebrow": "Conclusion Stratégique",
+    "headline": "Construisons votre corridor",
+    "headlineAccent": "avec une certitude totale.",
+    "description": "Protégez votre capital, accélérez votre entrée sur le marché et éliminez la friction réglementaire avec une équipe dirigeante qui défend vos intérêts des deux côtés de l'Atlantique.",
+    "ctaPlaceholder": "vous@entreprise.fr",
+    "ctaButton": "Planifier une Session Stratégique",
+    "note": "Session exécutive d'exploration directe avec les associées fondatrices. Zéro vente forcée, 100% valeur stratégique.",
     "triptych": [
       {
         "label": "N° 01",
-        "title": "Passé",
-        "subtitle": "Héritage"
+        "title": "Clermont-Ferrand",
+        "subtitle": "Europe · France"
       },
       {
         "label": "N° 02",
-        "title": "Présent",
-        "subtitle": "Pratique"
+        "title": "Bogotá",
+        "subtitle": "LATAM · DACH"
       },
       {
         "label": "N° 03",
-        "title": "Avenir",
-        "subtitle": "Legs"
+        "title": "Montréal",
+        "subtitle": "Deep Tech · IA"
       }
     ]
   }
