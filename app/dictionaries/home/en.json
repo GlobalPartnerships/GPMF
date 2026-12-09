@@ -1,168 +1,163 @@
 {
   "hero": {
-    "eyebrow": "Global Strategy · Est. 2019",
-    "headlinePart1": "Navigating\nglobal complexity with",
-    "headlineAccent": "strategic intelligence",
-    "headlinePart3": "& precision.",
-    "description": "GPMF provides the sophisticated tools and advisory required for businesses who demand precision in every market — and patience in every partnership.",
-    "ctaPrimary": "Strategic Plans",
-    "ctaSecondary": "Free Diagnosis",
+    "eyebrow": "The Transatlantic Business Bridge · Europe ⇄ Latin America",
+    "headlinePart1": "Connecting and governing",
+    "headlineAccent": "technology expansion",
+    "headlinePart3": "between Europe and Latin America.",
+    "description": "Structuring commercial distribution channels for European industrial manufacturers and securing exclusive technology representations for established South American firms, under an audited Zero-Findings fiduciary standard.",
+    "ctaPrimary": "Schedule Strategic Diagnosis",
+    "ctaSecondary": "Explore the 3 Mandates",
     "stats": [
       {
-        "value": "10+",
-        "label": "Years of\nexperience"
+        "value": "€1.5M+",
+        "label": "German (BMBF) &\nDAAD Funds Managed"
       },
       {
-        "value": "12",
-        "label": "Senior\nconsultants"
+        "value": "7 Years",
+        "label": "100% Zero Audit\nFindings Track Record"
       },
       {
-        "value": "3",
-        "label": "Global\noffices"
+        "value": "+150",
+        "label": "Tech Companies\nin Network (ChileTec)"
       }
     ],
     "regions": [
-      "North America",
-      "Latin America",
-      "Europe"
+      "Bogotá",
+      "Clermont-Ferrand",
+      "Montreal"
     ],
-    "ratingLabel": "Live operations across three regions",
-    "verticalCaption": "Issue N°XII — Spring Quarterly"
+    "ratingLabel": "3-Node Architecture · Europe ⇄ LATAM",
+    "verticalCaption": "Fiduciary Standard · Zero Findings"
   },
   "trustedBy": {
-    "label": "Our Experience",
-    "description": "Technical, operational, and financial rigor endorsed by top-tier global organizations.",
+    "label": "Verifiable Credentials",
+    "description": "Fiduciary governance and operational precision backed by tier-one global institutions:",
     "brands": [
-      "Colciencias",
-      "INRAE (Fr)",
-      "CEMarin",
-      "AgriFoodTEF",
-      "DAAD (DE)",
-      "Universidad Nacional de Colombia"
+      "German Federal Ministry of Research (BMBF)",
+      "German Academic Exchange Service (DAAD)",
+      "French National Research Institute (INRAE)",
+      "European AI & Robotics Consortium (AgrifoodTEF)",
+      "ChileTec Technology Hub",
+      "ColombiaCONNECT Transatlantic Consortium"
     ]
   },
   "principles": {
-    "eyebrow": "Our Practice",
-    "headline": "Three services",
-    "headlineAccent": "that move our partners across borders.",
+    "eyebrow": "The 3 Mandates",
+    "headline": "Three strategic fronts",
+    "headlineAccent": "to operate across Europe and Latin America.",
     "items": [
       {
         "number": "01",
-        "title": "Internationalization & Strategic Alliances",
-        "description": "We help businesses expand and soft-land between Europe and Latin America, building solid alliances and turning cultural friction into lasting competitive advantage.",
+        "title": "Structuring a European Consortium, R&D Alliance, or Impact Round?",
+        "description": "We validate strategic coherence, corporate governance, and eligibility for European instruments (develoPPP, Horizon Europe) or impact funds—ensuring solid industrial or scientific operations pass committee scrutiny.",
         "deliverables": [
-          "Market entry",
-          "Strategic alliances",
-          "Soft landing"
+          "Institutional Readiness",
+          "Bilingual Executive Brief",
+          "C-Level Engagement"
         ]
       },
       {
         "number": "02",
-        "title": "AI & Analytics Consulting",
-        "description": "We turn scattered data into strategic decisions for high-potential SMEs and NGOs — from maturity diagnosis to data architecture and automation.",
+        "title": "Opening Commercial Channels or Tech Partnerships (Europe ⇄ LATAM)?",
+        "description": "We map and pre-qualify integrators, distributors, or manufacturers across Germany, France, and LATAM—conducting on-the-ground validation from Bogotá and Clermont-Ferrand without informal intermediaries.",
         "deliverables": [
-          "AI strategy",
-          "Data analytics",
-          "Automation"
+          "On-Site Partner Scouting",
+          "Bilateral Channel Setup",
+          "Commercial Due Diligence"
         ]
       },
       {
         "number": "03",
-        "title": "Intercultural & Interdisciplinary Management",
-        "description": "We strengthen your team's ability to collaborate, innovate and lead in global environments, turning cultural and technical diversity into your greatest asset.",
+        "title": "Need Fractional Representation & On-the-Ground Continuity?",
+        "description": "Executive field leadership to consolidate key accounts and institutional alliances, backed by operational and data governance under a Build-Operate-Transfer (BOT) structure and a Zero-Findings audit standard.",
         "deliverables": [
-          "Team training",
-          "Leadership",
-          "Culture"
+          "Fractional Leadership",
+          "BOT & Data Governance",
+          "Zero-Findings Standard"
         ]
       }
     ]
   },
   "methodology": {
-    "eyebrow": "Methodology",
-    "headline": "Our",
-    "headlineAccent": "specialty.",
-    "description": "Four deliberate steps we take to help our partners read, enter and win their target markets — from first assessment to measurable delivery.",
+    "eyebrow": "3-Step Plan",
+    "headline": "Eliminating",
+    "headlineAccent": "friction.",
+    "description": "A three-phase methodology to validate your thesis, audit counterparties on the ground, and govern bilateral execution with full operational certainty.",
     "steps": [
       {
         "number": "01",
-        "title": "Assess",
-        "description": "Deep-dive into your current position, market landscape, and competitive environment."
+        "title": "Strategic Readiness & Pre-Validation",
+        "description": "Phase 1 (2–3 weeks): we assess strategic coherence, governance, and real fit against target funds, consortia, or channels with zero blind commitments."
       },
       {
         "number": "02",
-        "title": "Strategize",
-        "description": "Apply high-fidelity analytical tools to map opportunities, risks, and partnership pathways."
+        "title": "Partner Scouting & Due Diligence",
+        "description": "We audit the exact counterparty on the ground—European manufacturers or leading LATAM distributors—validating technical and commercial solvency."
       },
       {
         "number": "03",
-        "title": "Execute",
-        "description": "Deploy our network of on-the-ground partners and cultural bridges to open markets."
-      },
-      {
-        "number": "04",
-        "title": "Deliver",
-        "description": "Generate measurable outcomes and sustainable market presence for lasting growth."
+        "title": "Deal Closing & Field Governance",
+        "description": "We co-design channel or representation agreements and govern local execution to secure revenue and continuous fiduciary compliance."
       }
     ],
     "quote": {
-      "text": "GPMF is the rare firm that respects your business as a living organism — not a spreadsheet. After fifteen years in international trade, I have not changed partners. I have changed perspective.",
-      "author": "— H. Marlowe, Director, ProColombia"
+      "text": "We are not sales brokers or passive intermediaries. We operate as the fiduciary bridge aligning European technology supply with established Latin American demand.",
+      "author": "— GPMF · Transatlantic Market Maker Thesis"
     }
   },
   "caseStudies": {
-    "eyebrow": "Selected Work",
-    "headline": "Success stories.",
+    "eyebrow": "Audited Credentials",
+    "headline": "Verifiable track record.",
     "cases": [
       {
         "number": "N° 01",
-        "category": "Market Entry · 2023",
-        "title": "Casa Normandia",
-        "description": "An exploration of market entry and cultural bridging between Colombia and France, executed across nine months of strategic collaboration.",
-        "cta": "Explore project",
-        "link": "https://globalpartnerships.github.io/casa-normandia/index.html"
+        "category": "Germany · BMBF & DAAD",
+        "title": "ColombiaCONNECT Binational Consortium",
+        "description": "Executive leadership in allocating €1,000,000 in BMBF funding alongside JLU Giessen and Fraunhofer, and overseeing >€500,000 in DAAD funds with 100% compliance and Zero Audit Findings for 7 consecutive years.",
+        "cta": "Explore credentials",
+        "link": ""
       },
       {
         "number": "N° 02",
-        "category": "Healthcare · 2024",
-        "title": "Health Care Hospital",
-        "description": "Redefining international healthcare communication through a minimalist strategic language and a rigorous operational grid.",
-        "cta": "Explore project",
+        "category": "Southern Cone · ChileTec Corridor",
+        "title": "Commercial Antenna in Colombia",
+        "description": "Operation of the commercial representation in Colombia for 150+ Chilean technology companies, structuring co-delivery agreements and market expansion (Speaker, Horasis Global Summit 2026).",
+        "cta": "Explore credentials",
         "link": ""
       },
       {
         "number": "N° 03",
-        "category": "Strategy · 2023",
-        "title": "The Art of Precision",
-        "description": "A manifesto on strategic consulting in an age of digital transformation — executed as a limited engagement across 3 markets.",
-        "cta": "Explore project",
+        "category": "France / EU · INRAE & AgrifoodTEF",
+        "title": "AgroTechnoPôle & Agricultural AI",
+        "description": "Piloting AgroTechnoPôle within the €30M European AgrifoodTEF consortium (Digital Europe / Horizon Europe in AI & Agricultural Robotics) and generating >€140,000 in new R&D services with European industry.",
+        "cta": "Explore credentials",
         "link": ""
       }
     ]
   },
   "legacy": {
-    "eyebrow": "Begin",
-    "headline": "Join the",
-    "headlineAccent": "legacy.",
-    "description": "Step into a partnership where your vision is treated with the reverence it deserves. Join an exclusive circle of businesses transforming ambition into lasting international presence.",
-    "ctaPlaceholder": "your@email.com",
-    "ctaButton": "Get started",
-    "note": "Invitations open quarterly · Currently accepting Spring submissions",
+    "eyebrow": "Strategic Close",
+    "headline": "Build your corridor",
+    "headlineAccent": "with operational certainty.",
+    "description": "Protect your capital, accelerate market entry, and eliminate regulatory friction with an executive team defending your interests on both sides of the Atlantic.",
+    "ctaPlaceholder": "you@company.com",
+    "ctaButton": "Schedule Strategic Session",
+    "note": "Direct executive exploration session with the founding partners. Zero hard sell, 100% strategic value.",
     "triptych": [
       {
         "label": "N° 01",
-        "title": "Past",
-        "subtitle": "Heritage"
+        "title": "Clermont-Ferrand",
+        "subtitle": "Europe · France"
       },
       {
         "label": "N° 02",
-        "title": "Present",
-        "subtitle": "Practice"
+        "title": "Bogotá",
+        "subtitle": "LATAM · DACH"
       },
       {
         "label": "N° 03",
-        "title": "Future",
-        "subtitle": "Legacy"
+        "title": "Montreal",
+        "subtitle": "Deep Tech · AI"
       }
     ]
   }
