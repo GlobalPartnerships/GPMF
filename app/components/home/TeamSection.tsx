@@ -13,62 +13,69 @@ export function TeamSection({ dict }: TeamSectionProps) {
     dict.members[1]?.linkedin ?? "https://www.linkedin.com/in/adrianasancheztechforesight/";
 
   return (
-    <section id="team" className="bg-white py-24 lg:py-32 overflow-hidden">
-      <div className="max-w-[1440px] mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 items-stretch">
-          <div className="relative w-full min-h-[400px] lg:min-h-[600px] grid grid-cols-2 p-4 lg:p-12 gap-4 sm:gap-6">
-            <div className="relative w-full h-full">
-              <a
-                href={marcelaLinkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block w-full h-full transition-opacity hover:opacity-85"
-              >
-                <Image
-                  alt="Marcela Sánchez Vargas"
-                  className="w-full h-full object-cover rounded-xl shadow-md"
-                  src="/images/pack_imagenes_web/04_perfil_marcela_sanchez.jpg"
-                  width={360}
-                  height={820}
-                />
-              </a>
+    <section id="team" className="bg-white py-20 lg:py-28 overflow-hidden">
+      <div className="max-w-[1280px] mx-auto px-5 sm:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="lg:col-span-5 flex flex-col items-center justify-center p-8 rounded-2xl bg-[#F9FAFB] border border-foreground/10">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 w-full justify-items-center">
+              <div className="text-center">
+                <a
+                  href={marcelaLinkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block transition-opacity hover:opacity-85"
+                >
+                  <Image
+                    alt="Marcela Sánchez Vargas"
+                    className="w-44 h-44 object-cover object-top mx-auto rounded-2xl shadow-md"
+                    src="/images/pack_imagenes_web/04_perfil_marcela_sanchez.jpg"
+                    width={176}
+                    height={176}
+                  />
+                </a>
+                <p className="font-serif text-sm font-bold text-foreground mt-3">
+                  {dict.members[0]?.name ?? "Marcela Sánchez Vargas"}
+                </p>
+              </div>
+              <div className="text-center">
+                <a
+                  href={adrianaLinkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block transition-opacity hover:opacity-85"
+                >
+                  <Image
+                    alt="Adriana Sánchez Halleux"
+                    className="w-44 h-44 object-cover object-top mx-auto rounded-2xl shadow-md"
+                    src="/images/pack_imagenes_web/05_perfil_adriana_sanchez.jpg"
+                    width={176}
+                    height={176}
+                  />
+                </a>
+                <p className="font-serif text-sm font-bold text-foreground mt-3">
+                  {dict.members[1]?.name ?? "Adriana Sánchez Halleux"}
+                </p>
+              </div>
             </div>
-            <div className="relative w-full h-full">
-              <a
-                href={adrianaLinkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block w-full h-full transition-opacity hover:opacity-85"
-              >
-                <Image
-                  alt="Adriana Sánchez Halleux"
-                  className="w-full h-full object-cover rounded-xl shadow-md"
-                  src="/images/pack_imagenes_web/05_perfil_adriana_sanchez.jpg"
-                  width={360}
-                  height={820}
-                />
-              </a>
-            </div>
-            <div className="absolute bottom-6 left-8 sm:left-16 text-white text-[10px] tracking-[0.24em] uppercase opacity-95 drop-shadow-md pointer-events-none bg-black/55 px-3 py-1.5 rounded-full">
+            <div className="mt-6 text-surface-variant text-[10px] tracking-[0.22em] uppercase text-center border-t border-foreground/10 pt-4 w-full">
               {dict.studioLocation}
             </div>
           </div>
 
-          <div className="px-5 sm:px-8 lg:px-16 py-16 lg:py-12 flex flex-col justify-center items-center min-h-[400px] lg:min-h-[600px]">
-            <div className="max-w-xl min-w-0 w-full">
+          <div className="lg:col-span-7 flex flex-col justify-center">
+            <div className="w-full">
               <span className="tick text-[11px] tracking-[0.28em] uppercase text-burgundy font-semibold">
                 {dict.eyebrow}
               </span>
-              <h2 className="font-serif text-[32px] sm:text-[44px] lg:text-[60px] text-foreground my-6 leading-[1.04] tracking-[-0.02em]">
-                {dict.headlinePart1}
-                <br />
+              <h2 className="font-serif text-[32px] sm:text-[44px] lg:text-[54px] text-foreground my-5 leading-[1.06] tracking-[-0.02em]">
+                {dict.headlinePart1}{" "}
                 <span className="italic font-medium text-burgundy">{dict.headlineAccent}</span>
               </h2>
-              <p className="text-[14px] sm:text-[16px] text-surface-variant mb-10 leading-relaxed">
+              <p className="text-[14px] sm:text-[16px] text-surface-variant mb-8 leading-relaxed max-w-2xl">
                 {dict.description}
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
                 {dict.members.map((member) => (
                   <div
                     key={member.name}

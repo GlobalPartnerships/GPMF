@@ -3,8 +3,8 @@
     "eyebrow": "Europe & Amérique latine · Bogotá, France & Canada",
     "headlinePart1": "Nous déployons",
     "headlineAccent": "des projets techniques européens",
-    "headlinePart3": "en Colombie et identifions des fournisseurs DACH pour l'industrie locale.",
-    "description": "Cabinet boutique dirigé par ses fondatrices. Nous exécutons pilotes, structuration d'accords et recherche de fournisseurs en sprints de 2 à 6 mois — avec jalons fermés et honoraires fixes — avant tout engagement de capital dans une filiale locale.",
+    "headlinePart3": "en Colombie et identifions des fournisseurs en France et en Europe (zone DACH) pour l'industrie locale.",
+    "description": "Cabinet boutique dirigé par ses fondatrices depuis Bogotá et Clermont-Ferrand. Nous exécutons pilotes, structuration d'accords et recherche de fournisseurs européens en sprints de 2 à 6 mois — avec jalons fermés et honoraires fixes — avant tout engagement de capital dans une filiale locale.",
     "ctaPrimary": "Planifier un échange initial",
     "ctaSecondary": "Voir les 2 Mandats",
     "stats": [
@@ -37,13 +37,13 @@
     "label": "Parcours Exécutif Antérieur des Associées",
     "description": "Institutions et consortiums internationaux au sein desquels nos associées fondatrices ont exercé des fonctions de direction et techniques avant GPMF S.A.S. :",
     "brands": [
-      "DAAD & BMBF (Allemagne)",
+      "Financements DAAD & BMBF (Allemagne) gérés via CEMarin",
       "AgroTechnoPôle · AgrifoodTEF (€30M · Horizon Europe)",
-      "CEMarin",
+      "Centre d'Excellence Colombo-Allemand en Sciences Marines (CEMarin)",
       "ColombiaCONNECT",
       "Colciencias",
       "Universidad Nacional de Colombia",
-      "Freie Universität Berlin"
+      "Alumna · Freie Universität Berlin"
     ]
   },
   "principles": {
@@ -54,15 +54,15 @@
     "items": [
       {
         "number": "01",
-        "badge": "Mandat Sell-Side (DACH → Colombie)",
-        "title": "Entreprises Techniques Européennes (Allemagne, Suisse, Autriche)",
+        "badge": "Mandat Sell-Side (Europe → Colombie)",
+        "title": "Entreprises Techniques Européennes (France, Allemagne, Suisse, Autriche)",
         "problem": "Le problème : Vous souhaitez lancer un pilote, déployer une technologie ou structurer des conventions en Colombie sans équipe propre sur place et sans passer par des intermédiaires informels.",
         "whatWeDoLabel": "Ce que nous faisons :",
         "description": "",
         "deliverables": [
           "Validation locale de sites, partenaires techniques et entités en Colombie.",
           "Structuration d'accords et suivi opérationnel des pilotes sur le terrain.",
-          "Coordination directe en allemand et en anglais avec votre siège."
+          "Coordination directe en français, allemand et anglais avec votre siège."
         ],
         "ctaLabel": "Évaluer un Pilote en Colombie →"
       },
@@ -120,7 +120,7 @@
         "number": "N° 01",
         "category": "Parcours Antérieur · Allemagne & Colombie",
         "title": "Gestion fiduciaire Allemagne & Colombie",
-        "description": "En tant que Directrice Administrative de CEMarin (parcours antérieur), Marcela Sánchez a administré plus de 500 000 € de fonds de coopération allemande (DAAD et BMBF) pendant 7 années consécutives avec zéro anomalie d'audit, et coordonné l'alliance ColombiaCONNECT (1 M€).",
+        "description": "En tant que Directrice Administrative du Centre d'Excellence Colombo-Allemand en Sciences Marines (CEMarin, parcours antérieur), Marcela Sánchez a administré plus de 500 000 € de fonds de coopération allemande (DAAD et BMBF) pendant 7 années consécutives avec zéro anomalie d'audit, et coordonné l'alliance ColombiaCONNECT (1 M€).",
         "cta": "Parcours Exécutif Antérieur",
         "link": ""
       },

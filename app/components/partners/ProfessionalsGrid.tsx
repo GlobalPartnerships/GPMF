@@ -48,7 +48,7 @@ export function ProfessionalsGrid({ dict }: ProfessionalsGridProps) {
                     alt={person.name}
                     width={80}
                     height={80}
-                    className="object-cover w-full h-full"
+                    className="object-cover object-top w-full h-full"
                   />
                 </div>
               ) : (

@@ -79,13 +79,13 @@ export function Section1({ bagroundColor }: Section1Props) {
               <div className={styles.pinkCircle} data-parallax-speed="0.35" />
             </div>
             <p className={styles.impactBody}>
-              In prior executive roles at the German-Colombian CEMarin
-              consortium, our founding leadership managed over €500,000 in DAAD
-              and BMBF cooperation funds across 7+ consecutive years with 100%
-              audit compliance, alongside the €1M ColombiaCONNECT alliance and
-              +76% revenue growth (2020–2021 · ICMS 1,000+ participants). Within
-              GPMF S.A.S., we validate and execute operations through 2-to-6-month
-              sprints with closed milestones.
+              In prior executive roles at the Colombian-German Center of
+              Excellence in Marine Sciences (CEMarin), our founding leadership
+              managed over €500,000 in DAAD and BMBF cooperation funds across 7+
+              consecutive years with 100% audit compliance, alongside the €1M
+              ColombiaCONNECT alliance and +76% revenue growth (2020–2021 · ICMS
+              1,000+ participants). Within GPMF S.A.S., we validate and execute
+              operations through 2-to-6-month sprints with closed milestones.
             </p>
           </div>
         </div>
