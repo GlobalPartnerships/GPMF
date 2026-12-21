@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import { getDictionary, hasLocale, type Locale } from "@/app/dictionaries";
 import { RevealObserver } from "@/app/components/home/RevealObserver";
 import { PlansHeader } from "@/app/components/plans/PlansHeader";
-import { PlansGrid } from "@/app/components/plans/PlansGrid";
 import { DecoElements } from "@/app/components/plans/DecoElements";
 import { SideText } from "@/app/components/plans/SideText";
 import { DiagnosisCTA } from "@/app/components/plans/DiagnosisCTA";
@@ -29,9 +28,6 @@ export default async function PlansPage({ params }: PageParams) {
 
   const dict = await getDictionary(lang as Locale, "plans");
 
-  const standardPlans = dict.plans.filter((p) => p.category === "standard");
-  const customPlans = dict.plans.filter((p) => p.category === "custom");
-
   return (
     <>
       <RevealObserver />
@@ -48,13 +44,6 @@ export default async function PlansPage({ params }: PageParams) {
           headlinePart1={dict.headlinePart1}
           headlineAccent={dict.headlineAccent}
           subtitle={dict.subtitle}
-        />
-
-        <PlansGrid
-          dict={dict}
-          standardPlans={standardPlans}
-          customPlans={customPlans}
-          lang={lang}
         />
 
         <DiagnosisCTA

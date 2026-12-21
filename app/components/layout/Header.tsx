@@ -118,7 +118,6 @@ export function Header({ lang, dict }: HeaderProps) {
     { label: dict.home, href: `/${lang}` },
     { label: dict.pilars, href: `/${lang}/pilars` },
     { label: dict.services, href: `/${lang}/services` },
-    { label: dict.plans, href: `/${lang}/plans` },
     { label: dict.partners, href: `/${lang}/partners` },
   ];
 

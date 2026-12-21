@@ -1,31 +1,31 @@
 {
-  "eyebrow": "Tarification",
-  "headlinePart1": "Choisissez votre",
-  "headlineAccent": "offre.",
-  "subtitle": "Des solutions stratégiques sur mesure pour des équipes de toute taille — des entreprises en croissance aux engagements personnalisés.",
+  "eyebrow": "Modèle d'Intervention",
+  "headlinePart1": "Sprints de 2 à 6 mois avec",
+  "headlineAccent": "jalons fermés.",
+  "subtitle": "Nous évaluons l'adéquation réelle avant de soumettre une proposition. Chaque mandat repose sur un périmètre défini, des jalons mesurables et des honoraires fixes.",
   "tabs": {
-    "enterprise": "Entreprise",
-    "custom": "Sur Mesure"
+    "enterprise": "Sell-Side",
+    "custom": "Buy-Side"
   },
   "sideText": {
     "line1": "Global Partnerships &",
     "line2": "Multidisciplinary Firm"
   },
-  "cta": "Nous Contacter",
+  "cta": "Planifier un échange initial",
   "emptyState": {
-    "standard": "Chez GPMF, les offres standard arrivent bientôt. Restez à l'écoute.",
-    "custom": "Chez GPMF, les offres sur mesure arrivent bientôt. Restez à l'écoute."
+    "standard": "Propositions à honoraires fixes définies après un premier échange.",
+    "custom": "Propositions à honoraires fixes définies après un premier échange."
   },
   "diagnosisCta": {
-    "eyebrow": "Par où commencer",
-    "headline": "Vous ne savez pas encore",
-    "headlineAccent": "quoi choisir ?",
-    "body": "Commencez simplement — faites l'un de nos diagnostics brefs. Dix minutes suffisent à situer votre organisation et à déterminer laquelle de nos méthodes lui convient vraiment.",
-    "ctaLabel": "Diagnostic",
-    "footnote": "Sans inscription · 10 minutes"
+    "eyebrow": "Échange Initial",
+    "headline": "Nous évaluons l'adéquation",
+    "headlineAccent": "avant toute proposition.",
+    "body": "Présentez-nous votre projet technique en Colombie ou le fournisseur européen recherché. Nous travaillons avec des périmètres clairs, des jalons mesurables et des honoraires fixes.",
+    "ctaLabel": "Accéder au Diagnostic Initial",
+    "footnote": "Sprints de 2 à 6 mois · Honoraires fixes par jalon"
   },
   "meta": {
-    "title": "Offres et Tarifs | GPMF",
-    "description": "Découvrez les offres de conseil stratégique GPMF — du diagnostic et sprint jusqu'aux partenariats exécutifs."
+    "title": "Modèle d'Intervention | GPMF",
+    "description": "Sprints de 2 à 6 mois avec jalons fermés et honoraires fixes pour des mandats techniques entre l'Europe et l'Amérique latine."
   }
 }

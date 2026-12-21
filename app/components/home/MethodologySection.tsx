@@ -80,19 +80,21 @@ export function MethodologySection({ dict }: MethodologySectionProps) {
           ))}
         </div>
 
-        <div className="mt-44 lg:mt-56 flex flex-col gap-8 md:grid md:grid-cols-12 md:items-end">
-          <div className="col-span-12 md:col-span-2 min-w-0">
-            <span className="font-serif italic text-4xl sm:text-6xl text-primary-fixed-dim">&ldquo;</span>
+        {dict.quote?.text && (
+          <div className="mt-44 lg:mt-56 flex flex-col gap-8 md:grid md:grid-cols-12 md:items-end">
+            <div className="col-span-12 md:col-span-2 min-w-0">
+              <span className="font-serif italic text-4xl sm:text-6xl text-primary-fixed-dim">&ldquo;</span>
+            </div>
+            <div className="col-span-12 md:col-span-8 min-w-0">
+              <p className="font-serif text-lg sm:text-2xl md:text-3xl leading-[1.35] text-white/90">
+                {dict.quote.text}
+              </p>
+              <p className="mt-8 text-[11px] tracking-[0.22em] uppercase text-white/50">
+                {dict.quote.author}
+              </p>
+            </div>
           </div>
-          <div className="col-span-12 md:col-span-8 min-w-0">
-            <p className="font-serif text-lg sm:text-2xl md:text-3xl leading-[1.35] text-white/90">
-              {dict.quote.text}
-            </p>
-            <p className="mt-8 text-[11px] tracking-[0.22em] uppercase text-white/50">
-              {dict.quote.author}
-            </p>
-          </div>
-        </div>
+        )}
       </div>
     </section>
   );

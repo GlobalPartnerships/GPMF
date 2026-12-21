@@ -1,31 +1,31 @@
 {
-  "eyebrow": "Preise",
-  "headlinePart1": "Wählen Sie Ihren",
-  "headlineAccent": "Plan.",
-  "subtitle": "Maßgeschneiderte strategische Lösungen für Teams jeder Größe — von wachsenden Unternehmen bis hin zu individuellen Engagements.",
+  "eyebrow": "Arbeitsmodell",
+  "headlinePart1": "Sprints von 2 bis 6 Monaten mit",
+  "headlineAccent": "klaren Meilensteinen.",
+  "subtitle": "Wir prüfen vor jedem Angebot die tatsächliche Passung. Jedes Mandat arbeitet mit klar abgegrenztem Umfang, messbaren Meilensteinen und festen Honoraren.",
   "tabs": {
-    "enterprise": "Unternehmen",
-    "custom": "Individuell"
+    "enterprise": "Sell-Side",
+    "custom": "Buy-Side"
   },
   "sideText": {
     "line1": "Global Partnerships &",
     "line2": "Multidisciplinary Firm"
   },
-  "cta": "Kontakt aufnehmen",
+  "cta": "Erstgespräch vereinbaren",
   "emptyState": {
-    "standard": "Bei GPMF kommen die Standardpläne bald. Bleiben Sie dran.",
-    "custom": "Bei GPMF kommen die individuellen Pläne bald. Bleiben Sie dran."
+    "standard": "Maßgeschneiderte Festpreisangebote nach einem Erstgespräch.",
+    "custom": "Maßgeschneiderte Festpreisangebote nach einem Erstgespräch."
   },
   "diagnosisCta": {
-    "eyebrow": "Wo anfangen",
-    "headline": "Sie wissen noch nicht,",
-    "headlineAccent": "was Sie wählen sollen?",
-    "body": "Fangen Sie einfach an — machen Sie eine unserer kurzen Analysen. Zehn Minuten zeigen uns, wo Ihre Organisation steht und welche unserer Methoden sie wirklich braucht.",
-    "ctaLabel": "Diagnose",
-    "footnote": "Keine Anmeldung nötig · 10 Minuten"
+    "eyebrow": "Erstgespräch",
+    "headline": "Wir prüfen die Passung",
+    "headlineAccent": "vor jedem Angebot.",
+    "body": "Schildern Sie uns Ihr technisches Vorhaben in Kolumbien oder den gesuchten europäischen Hersteller. Wir arbeiten mit klarem Umfang, festen Meilensteinen und Festhonoraren.",
+    "ctaLabel": "Zur Erstdiagnose",
+    "footnote": "2–6 Monate Sprints · Feste Honorare nach Meilensteinen"
   },
   "meta": {
-    "title": "Angebote und Preise | GPMF",
-    "description": "Entdecken Sie die strategischen Beratungsangebote von GPMF — von Diagnosen und Sprints bis zu Executive-Partnerschaften."
+    "title": "Arbeitsmodell | GPMF",
+    "description": "Sprints von 2 bis 6 Monaten mit festen Meilensteinen und Festhonoraren für technische Mandate zwischen Europa und Lateinamerika."
   }
 }

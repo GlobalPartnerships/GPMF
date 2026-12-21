@@ -10,9 +10,10 @@ interface CaseStudiesSectionProps {
 }
 
 const caseImages = [
-  "/images/pack_imagenes_web/18_caso_estudio_casa_normandia.jpg",
+  "/images/pack_imagenes_web/09_marcela_panel_daad_alemania.png",
   "/images/pack_imagenes_web/19_caso_estudio_agrotech.jpg",
-  "/images/pack_imagenes_web/16_dashboard_analitica_dash.png",
+  "/images/pack_imagenes_web/18_caso_estudio_casa_normandia.jpg",
+  "/images/pack_imagenes_web/14_reunion_prochile_softlanding.jpg",
 ];
 
 export function CaseStudiesSection({ dict }: CaseStudiesSectionProps) {
@@ -26,17 +27,22 @@ export function CaseStudiesSection({ dict }: CaseStudiesSectionProps) {
   };
 
   return (
-    <section id="work" className="pt-32 pb-32 bg-[#111111] border-t border-white/5 overflow-hidden">
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-8 mb-16 grid grid-cols-12 gap-8 items-end">
-        <div className="col-span-12 md:col-span-7 min-w-0">
+    <section id="work" className="pt-28 pb-28 bg-[#111111] border-t border-white/5 overflow-hidden">
+      <div className="max-w-[1280px] mx-auto px-5 sm:px-8 mb-14 grid grid-cols-12 gap-8 items-end">
+        <div className="col-span-12 md:col-span-8 min-w-0">
           <span className="tick text-[11px] tracking-[0.28em] uppercase text-rose-dim font-semibold">
             {dict.eyebrow}
           </span>
-          <h2 className="font-serif text-[32px] sm:text-[44px] lg:text-[60px] text-white mt-8 leading-[1.05]">
+          <h2 className="font-serif text-[32px] sm:text-[44px] lg:text-[56px] text-white mt-6 leading-[1.08]">
             {dict.headline}
           </h2>
+          {dict.subtitle && (
+            <p className="text-gray-400 text-[14px] sm:text-[16px] mt-4 max-w-2xl leading-relaxed">
+              {dict.subtitle}
+            </p>
+          )}
         </div>
-        <div className="col-span-12 md:col-span-5 flex md:justify-end gap-2">
+        <div className="col-span-12 md:col-span-4 flex md:justify-end gap-2">
           <button
             onClick={() => scroll("left")}
             aria-label="Previous"
@@ -74,33 +80,35 @@ export function CaseStudiesSection({ dict }: CaseStudiesSectionProps) {
                   className="object-cover transition-transform duration-700 group-hover:scale-105 opacity-85"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-black/30" />
-                <div className="absolute top-6 left-6 right-6 flex justify-between text-[10px] tracking-[0.22em] uppercase text-white/90 font-medium z-10 drop-shadow">
+                <div className="absolute top-6 left-6 right-6 flex justify-between text-[10px] tracking-[0.2em] uppercase text-white/90 font-medium z-10 drop-shadow">
                   <span>{c.number}</span>
                   <span>{c.category}</span>
                 </div>
-                <div className="absolute bottom-6 left-6 font-serif italic text-white text-2xl z-10 drop-shadow-md">
+                <div className="absolute bottom-6 left-6 right-6 font-serif italic text-white text-xl z-10 drop-shadow-md">
                   {c.title}
                 </div>
               </div>
-              <div className="p-10 flex flex-col justify-between flex-1">
+              <div className="p-8 sm:p-10 flex flex-col justify-between flex-1">
                 <div>
-                  <h3 className="font-serif text-3xl lg:text-4xl text-white mb-5 leading-tight group-hover:text-rose-dim transition-colors">
+                  <h3 className="font-serif text-2xl lg:text-3xl text-white mb-4 leading-tight group-hover:text-rose-dim transition-colors">
                     {c.title}
                   </h3>
-                  <p className="text-gray-400 text-[15px] leading-relaxed max-w-md">
+                  <p className="text-gray-400 text-[14px] sm:text-[15px] leading-relaxed">
                     {c.description}
                   </p>
                 </div>
-                <div className="mt-12 flex items-center justify-between">
+                <div className="mt-10 flex items-center justify-between">
                   <div className="flex items-center gap-4">
-                    <div className="w-10 h-[1px] bg-white/30" />
-                    <span className="text-[10px] tracking-[0.22em] uppercase text-white font-medium">
+                    <div className="w-8 h-[1px] bg-white/30" />
+                    <span className="text-[10px] tracking-[0.22em] uppercase text-white/80 font-medium">
                       {c.cta}
                     </span>
                   </div>
-                  <svg className="w-5 h-5 text-white/60 group-hover:text-rose-dim transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 17L17 7M17 7H7M17 7v10" />
-                  </svg>
+                  {c.link && (
+                    <svg className="w-5 h-5 text-white/60 group-hover:text-rose-dim transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 17L17 7M17 7H7M17 7v10" />
+                    </svg>
+                  )}
                 </div>
               </div>
             </div>
@@ -109,7 +117,7 @@ export function CaseStudiesSection({ dict }: CaseStudiesSectionProps) {
           return (
             <div
               key={c.number}
-              className={`${styles.card} flex-shrink-0 w-[88vw] sm:w-[460px] snap-start`}
+              className={`${styles.card} flex-shrink-0 w-[88vw] sm:w-[440px] snap-start`}
             >
               {c.link ? (
                 <a
@@ -127,6 +135,14 @@ export function CaseStudiesSection({ dict }: CaseStudiesSectionProps) {
           );
         })}
       </div>
+
+      {dict.footnote && (
+        <div className="max-w-[1280px] mx-auto px-5 sm:px-8 mt-12">
+          <p className="text-center text-xs sm:text-sm text-gray-400 italic border-t border-white/10 pt-8">
+            {dict.footnote}
+          </p>
+        </div>
+      )}
     </section>
   );
 }

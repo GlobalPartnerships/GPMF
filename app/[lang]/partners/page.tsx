@@ -33,9 +33,9 @@ export default async function PartnersPage({ params }: PageParams) {
       <RevealObserver />
       <main className={styles.pageMain}>
         <PartnersHero dict={dict.hero} />
+        <TeamSection dict={dict.team} lang={lang} />
         <ProfessionalsGrid dict={dict.professionals} />
         <CorporatePartners dict={dict.corporatePartners} />
-        <TeamSection dict={dict.team} lang={lang} />
         <PartnersCollaborationCta dict={dict.cta} />
       </main>
     </>

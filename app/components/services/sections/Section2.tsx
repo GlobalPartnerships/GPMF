@@ -34,7 +34,7 @@ export function Section2({ bagroundColor }: Section2Props) {
             <article className={styles.article_2}>
                 <div>
                     <h2 className={styles.art_2_title}>The operational engine</h2>
-                    <div className={styles.art_2_body}>We move organizations from manual spreadsheets to centralized, high-performance systems: real-time control dashboards, automated workflows (RevOps) and decision-ready reporting. Teams recover up to 40% of their strategic time.
+                    <div className={styles.art_2_body}>We move organizations from manual spreadsheets to centralized, high-performance systems: real-time control dashboards, automated workflows (RevOps) and decision-ready reporting — eliminating repetitive manual tracking across operations.
                     <div className={styles.art_2_ring} data-parallax-speed="0.12"></div>
 
                     </div>

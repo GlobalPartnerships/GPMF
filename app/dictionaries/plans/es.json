@@ -1,31 +1,31 @@
 {
-  "eyebrow": "Precios",
-  "headlinePart1": "Elegí tu",
-  "headlineAccent": "plan.",
-  "subtitle": "Soluciones estratégicas a medida para equipos de cualquier escala — desde empresas en crecimiento hasta compromisos personalizados.",
+  "eyebrow": "Modalidad de Trabajo",
+  "headlinePart1": "Sprints de 2 a 6 meses con",
+  "headlineAccent": "hitos cerrados.",
+  "subtitle": "Evaluamos si existe encaje real antes de presentar una propuesta. Trabajamos con alcances acotados, hitos medibles y honorarios fijos definidos según el mandato.",
   "tabs": {
-    "enterprise": "Empresarial",
-    "custom": "Personalizado"
+    "enterprise": "Sell-Side",
+    "custom": "Buy-Side"
   },
   "sideText": {
     "line1": "Global Partnerships &",
     "line2": "Multidisciplinary Firm"
   },
-  "cta": "Contactanos",
+  "cta": "Agendar Conversación Inicial",
   "emptyState": {
-    "standard": "En GPMF, los planes estándar están próximamente. Mantenete al tanto.",
-    "custom": "En GPMF, los planes personalizados están próximamente. Mantenete al tanto."
+    "standard": "Propuestas estructuradas a medida tras conversación inicial.",
+    "custom": "Propuestas estructuradas a medida tras conversación inicial."
   },
   "diagnosisCta": {
-    "eyebrow": "Por dónde empezar",
-    "headline": "¿No sabés qué",
-    "headlineAccent": "elegir?",
-    "body": "Empezá simple — hacé uno de nuestros diagnósticos breves. Diez minutos nos dicen dónde está parada tu organización y cuál de nuestros métodos necesita realmente.",
-    "ctaLabel": "Diagnóstico",
-    "footnote": "Sin registro · 10 minutos"
+    "eyebrow": "Conversación Inicial",
+    "headline": "Evaluamos si existe",
+    "headlineAccent": "encaje real.",
+    "body": "Cuéntanos tu proyecto técnico en Colombia o el proveedor europeo que buscas. Definimos alcances claros, hitos cerrados y honorarios fijos antes de iniciar.",
+    "ctaLabel": "Ir al Diagnóstico Inicial",
+    "footnote": "Sprints de 2 a 6 meses · Honorarios fijos por hitos"
   },
   "meta": {
-    "title": "Planes y Precios | GPMF",
-    "description": "Explorá los planes de consultoría estratégica de GPMF — desde diagnósticos y sprints hasta alianzas ejecutivas."
+    "title": "Modalidad de Trabajo | GPMF",
+    "description": "Sprints de 2 a 6 meses con hitos cerrados y honorarios fijos para mandatos técnicos entre Europa y Latinoamérica."
   }
 }

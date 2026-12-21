@@ -10,10 +10,10 @@
       "label": "Principle One",
       "title": "Strategic",
       "titleLine2": "Governance",
-      "description": "We design compliance architectures and auditable workflows that give international institutions, scientific consortia, and fund managers the financial traceability they need to operate with zero fiscal findings.",
+      "description": "We design compliance architectures and auditable workflows that deliver financial traceability and closed-milestone operational control across binational technical projects.",
       "deliverables": [
         "Institutional process engineering",
-        "International fund eligibility",
+        "Closed-milestone operational tracking",
         "Compliance architecture",
         "Financial traceability systems"
       ],
@@ -29,7 +29,7 @@
         "Business intelligence dashboards",
         "RevOps workflow automation",
         "Process digitization",
-        "40% strategic time recovery"
+        "Real-time operational traceability"
       ],
       "ctaLabel": "Our methodology"
     },
@@ -49,9 +49,9 @@
     }
   ],
   "cta": {
-    "eyebrow": "Explore",
-    "headline": "Meet our\nplans",
-    "description": "Discover tailored institutional solutions and find the path that fits your vision.",
+    "eyebrow": "Initial Conversation",
+    "headline": "Assess real\nstrategic fit",
+    "description": "We operate in 2-to-6-month sprints with bounded scope, closed milestones, and fixed fees.",
     "displayText": "next",
     "globalReachTitle": "Global Reach",
     "globalReachDescription": "Extending operational excellence across continents, connecting institutions to results worldwide.",

@@ -1,168 +1,178 @@
 {
   "hero": {
-    "eyebrow": "Estrategia Global · Est. 2019",
-    "headlinePart1": "Navegando\nla complejidad global con",
-    "headlineAccent": "inteligencia estratégica",
-    "headlinePart3": "y precisión.",
-    "description": "GPMF provee las herramientas sofisticadas y la asesoría requerida para empresas que exigen precisión en cada mercado — y paciencia en cada alianza.",
-    "ctaPrimary": "Planes Estratégicos",
-    "ctaSecondary": "Diagnóstico Gratuito",
+    "eyebrow": "Europa y Latinoamérica · Bogotá, Francia y Canadá",
+    "headlinePart1": "Aterrizamos",
+    "headlineAccent": "proyectos técnicos europeos",
+    "headlinePart3": "en Colombia y buscamos proveedores DACH para la industria local.",
+    "description": "Somos una firma boutique dirigida por sus fundadoras. Ejecutamos pilotos, estructuración de convenios y búsqueda de proveedores en sprints de 2 a 6 meses — con hitos cerrados y honorarios fijos — antes de que tu empresa comprometa capital en una filial o equipo propio.",
+    "ctaPrimary": "Agendar Conversación Inicial",
+    "ctaSecondary": "Ver los 2 Mandatos",
     "stats": [
       {
-        "value": "10+",
-        "label": "Años de\nexperiencia"
+        "value": "€1.5M+",
+        "label": "Fondos DAAD y BMBF gestionados\nen trayectoria previa"
       },
       {
-        "value": "12",
-        "label": "Consultores\nsenior"
+        "value": "7+ Años",
+        "label": "100% cumplimiento en auditorías\nAlemania–Colombia"
       },
       {
-        "value": "3",
-        "label": "Oficinas\nglobales"
+        "value": "5 Deptos.",
+        "label": "Creados desde cero en red\nbinacional de universidades"
+      },
+      {
+        "value": "+76%",
+        "label": "Crecimiento de ingresos (2020–2021)\n· ICMS 1.000+ part."
       }
     ],
     "regions": [
-      "Norteamérica",
-      "Latinoamérica",
-      "Europa"
+      "Bogotá",
+      "Clermont-Ferrand",
+      "Montreal"
     ],
-    "ratingLabel": "Operaciones activas en tres regiones",
-    "verticalCaption": "Edición N°XII — Boletín Trimestral"
+    "ratingLabel": "Sede legal: Bogotá · Socias en CO, FR y CA",
+    "verticalCaption": "Sprints de 2 a 6 meses · Hitos cerrados"
   },
   "trustedBy": {
-    "label": "Nuestra Experiencia",
-    "description": "Rigor técnico, operativo y financiero avalado por organizaciones globales de primer nivel.",
+    "label": "Trayectoria Ejecutiva Previa de las Socias",
+    "description": "Instituciones y consorcios internacionales donde nuestras socias fundadoras ejercieron roles directivos y técnicos previos a GPMF S.A.S.:",
     "brands": [
-      "Colciencias",
-      "INRAE (Fr)",
+      "DAAD & BMBF (Alemania)",
+      "AgroTechnoPôle · AgrifoodTEF (€30M · Horizon Europe)",
       "CEMarin",
-      "AgriFoodTEF",
-      "DAAD (DE)",
-      "Universidad Nacional de Colombia"
+      "ColombiaCONNECT",
+      "Colciencias",
+      "Universidad Nacional de Colombia",
+      "Freie Universität Berlin"
     ]
   },
   "principles": {
-    "eyebrow": "Nuestra Práctica",
-    "headline": "Tres servicios",
-    "headlineAccent": "que impulsan a nuestros socios más allá de las fronteras.",
+    "eyebrow": "Nuestros 2 Mandatos · Q1",
+    "headline": "Alcances acotados, hitos medibles",
+    "headlineAccent": "y honorarios fijos.",
+    "subtitle": "Ejecutamos en sprints de 2 a 6 meses con hitos cerrados y honorarios fijos — antes de comprometer capital en una filial o equipo propio.",
     "items": [
       {
         "number": "01",
-        "title": "Internacionalización y Alianzas Estratégicas",
-        "description": "Ayudamos a las empresas a expandirse y aterrizar (soft landing) entre Europa y América Latina, construyendo alianzas sólidas y convirtiendo la fricción cultural en una ventaja competitiva duradera.",
+        "badge": "Mandato Sell-Side (DACH → Colombia)",
+        "title": "Empresas Técnicas Europeas (Alemania, Suiza, Austria)",
+        "problem": "El problema: Quieres ejecutar un piloto, desplegar tecnología o estructurar convenios en Colombia, pero no tienes equipo propio en terreno y te preocupa perder tiempo con intermediarios informales.",
+        "whatWeDoLabel": "Qué hacemos:",
+        "description": "",
         "deliverables": [
-          "Entrada al mercado",
-          "Alianzas estratégicas",
-          "Soft landing"
-        ]
+          "Validación local de sitios, socios técnicos y entidades en Colombia.",
+          "Estructuración de convenios y seguimiento operativo de pilotos en terreno.",
+          "Coordinación directa en alemán e inglés con tu casa matriz."
+        ],
+        "ctaLabel": "Evaluar Piloto en Colombia →"
       },
       {
         "number": "02",
-        "title": "Consultoría en IA y Analítica",
-        "description": "Transformamos datos dispersos en decisiones estratégicas para pymes y ONG de alto potencial — del diagnóstico de madurez a la arquitectura de datos y la automatización.",
+        "badge": "Mandato Buy-Side (Colombia y Chile → Europa)",
+        "title": "Industrias y Distribuidores Técnicos en LatAm",
+        "problem": "El problema: Necesitas maquinaria, equipos o marcas europeas con estándares técnicos altos, pero los fabricantes en Alemania o Francia no responden correos fríos y el idioma frena la negociación.",
+        "whatWeDoLabel": "Qué hacemos:",
+        "description": "",
         "deliverables": [
-          "Estrategia de IA",
-          "Analítica de datos",
-          "Automatización"
-        ]
-      },
-      {
-        "number": "03",
-        "title": "Gestión Intercultural e Interdisciplinaria",
-        "description": "Fortalecemos la capacidad de su equipo para colaborar, innovar y liderar en entornos globales, convirtiendo la diversidad cultural y técnica en su mayor ventaja.",
-        "deliverables": [
-          "Formación de equipos",
-          "Liderazgo",
-          "Cultura"
-        ]
+          "Búsqueda y filtro de fabricantes de nicho en Alemania, Francia y Suiza.",
+          "Acercamiento directo en alemán y francés desde Europa y Colombia.",
+          "Agenda con decisores reales y apoyo en la negociación inicial."
+        ],
+        "ctaLabel": "Buscar Proveedores en Europa →"
       }
     ]
   },
   "methodology": {
     "eyebrow": "Metodología",
-    "headline": "Nuestra",
-    "headlineAccent": "especialidad.",
-    "description": "Cuatro pasos deliberados que damos para ayudar a nuestros socios a leer, entrar y conquistar sus mercados objetivo — desde la evaluación inicial hasta una entrega medible.",
+    "headline": "Sprints de 2 a 6 meses",
+    "headlineAccent": "con hitos cerrados.",
+    "description": "Cuatro etapas acotadas con honorarios fijos para validar encaje técnico, ejecutar en terreno y entregar resultados verificables sin estructuras permanentes prematuras.",
     "steps": [
       {
         "number": "01",
-        "title": "Evaluar",
-        "description": "Inmersión profunda en tu posición actual, panorama de mercado y entorno competitivo."
+        "title": "Encaje y Alcance",
+        "description": "Evaluamos viabilidad técnica y definimos objetivos, entregables, cronograma y honorarios fijos antes de iniciar."
       },
       {
         "number": "02",
-        "title": "Estrategizar",
-        "description": "Aplicamos herramientas analíticas de alta fidelidad para mapear oportunidades, riesgos y rutas de alianza."
+        "title": "Filtro y Validación",
+        "description": "Precalificamos sitios y contrapartes en Colombia o fabricantes de nicho en Alemania, Francia y Suiza."
       },
       {
         "number": "03",
-        "title": "Ejecutar",
-        "description": "Desplegamos nuestra red de socios locales y puentes culturales para abrir mercados."
+        "title": "Ejecución Directa",
+        "description": "Coordinamos convenios, agendas con decisores y pilotos operativos en español, alemán, francés e inglés."
       },
       {
         "number": "04",
-        "title": "Entregar",
-        "description": "Generamos resultados medibles y presencia sostenible en el mercado para un crecimiento duradero."
+        "title": "Cierre por Hitos",
+        "description": "Entregamos documentación verificable, acuerdos estructurados y trazabilidad completa de cada hito."
       }
-    ],
-    "quote": {
-      "text": "GPMF es la firma poco común que respeta tu negocio como un organismo vivo — no como una hoja de cálculo. Después de quince años en comercio internacional, no cambié de socios. Cambié de perspectiva.",
-      "author": "— H. Marlowe, Director, ProColombia"
-    }
+    ]
   },
   "caseStudies": {
-    "eyebrow": "Trabajo Selecto",
-    "headline": "Casos de éxito.",
+    "eyebrow": "Trayectoria Verificable",
+    "headline": "Experiencia previa de nuestras socias fundadoras",
+    "subtitle": "Separamos explícitamente la trayectoria ejecutiva previa de nuestras socias de los contratos ejecutados por GPMF S.A.S.",
+    "footnote": "Cartas de recomendación ejecutiva y referencias institucionales (Alemania y Colombia) disponibles bajo solicitud formal.",
     "cases": [
       {
         "number": "N° 01",
-        "category": "Entrada al mercado · 2023",
-        "title": "Casa Normandia",
-        "description": "Una exploración de entrada al mercado y puente cultural entre Colombia y Francia, ejecutada a lo largo de nueve meses de colaboración estratégica.",
-        "cta": "Explorar proyecto",
-        "link": "https://globalpartnerships.github.io/casa-normandia/index.html"
+        "category": "Trayectoria Previa · Alemania y Colombia",
+        "title": "Gestión fiduciaria Alemania y Colombia",
+        "description": "Como Directora Administrativa de CEMarin (trayectoria previa), Marcela Sánchez administró más de €500.000 en fondos de cooperación alemana (DAAD y BMBF) durante 7 años consecutivos con cero hallazgos en auditorías, y coordinó la alianza ColombiaCONNECT (€1M).",
+        "cta": "Trayectoria Ejecutiva Previa",
+        "link": ""
       },
       {
         "number": "N° 02",
-        "category": "Salud · 2024",
-        "title": "Health Care Hospital",
-        "description": "Redefiniendo la comunicación sanitaria internacional mediante un lenguaje estratégico minimalista y una grilla operativa rigurosa.",
-        "cta": "Explorar proyecto",
+        "category": "Trayectoria Previa · Francia / Horizon Europe",
+        "title": "Infraestructura tecnológica europea",
+        "description": "Adriana Sánchez Halleux coordina infraestructura europea de inteligencia artificial y robótica agrícola dentro de AgroTechnoPôle / consorcio europeo AgrifoodTEF (€30M · Horizon Europe) en Francia.",
+        "cta": "AgroTechnoPôle · AgrifoodTEF",
         "link": ""
       },
       {
         "number": "N° 03",
-        "category": "Estrategia · 2023",
-        "title": "The Art of Precision",
-        "description": "Un manifiesto sobre consultoría estratégica en la era de la transformación digital — ejecutado como un compromiso limitado en 3 mercados.",
-        "cta": "Explorar proyecto",
+        "category": "Operación Propia · GPMF S.A.S.",
+        "title": "Laboratorio operativo propio (Casa Normandía)",
+        "description": "Sistematización completa de nuestra operación de hospitalidad en Bogotá mediante flujos automatizados (Zapier, Google Apps Script y tableros financieros en tiempo real), eliminando tareas manuales repetitivas.",
+        "cta": "Ver operación",
+        "link": "https://globalpartnerships.github.io/casa-normandia/index.html"
+      },
+      {
+        "number": "N° 04",
+        "category": "Caso Sectorial · GPMF S.A.S.",
+        "title": "Corredor Chile y Colombia (Caso sectorial)",
+        "description": "Acompañamiento operativo en Colombia para una firma chilena de tecnología en salud. Referencias institucionales disponibles bajo solicitud formal.",
+        "cta": "GPMF S.A.S.",
         "link": ""
       }
     ]
   },
   "legacy": {
-    "eyebrow": "Comenzar",
-    "headline": "Únete al",
-    "headlineAccent": "legado.",
-    "description": "Entra en una alianza donde tu visión es tratada con la reverencia que merece. Únete a un círculo exclusivo de empresas que transforman ambición en presencia internacional duradera.",
-    "ctaPlaceholder": "tu@email.com",
-    "ctaButton": "Comenzar",
-    "note": "Invitaciones abiertas trimestralmente · Actualmente aceptando solicitudes de primavera",
+    "eyebrow": "Conversación Inicial",
+    "headline": "Evaluamos si existe encaje real",
+    "headlineAccent": "antes de presentar una propuesta.",
+    "description": "Cuéntanos tu proyecto técnico en Colombia o el proveedor europeo que buscas. Trabajamos con alcances claros, hitos medibles y honorarios fijos.",
+    "ctaPlaceholder": "Escribir por correo",
+    "ctaButton": "Agendar Café Inicial (20 min)",
+    "note": "O completa nuestro formulario de diagnóstico inicial →",
     "triptych": [
       {
-        "label": "N° 01",
-        "title": "Pasado",
-        "subtitle": "Herencia"
+        "label": "Sede Legal",
+        "title": "Bogotá",
+        "subtitle": "Colombia"
       },
       {
-        "label": "N° 02",
-        "title": "Presente",
-        "subtitle": "Práctica"
+        "label": "Europa",
+        "title": "Clermont-Ferrand",
+        "subtitle": "Francia"
       },
       {
-        "label": "N° 03",
-        "title": "Futuro",
-        "subtitle": "Legado"
+        "label": "Norteamérica",
+        "title": "Montreal",
+        "subtitle": "Canadá"
       }
     ]
   }

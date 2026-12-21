@@ -1,11 +1,24 @@
 export interface PartnersDict {
   meta: { title: string; description: string };
-  hero: { eyebrow: string; headline: string; headlineKeyword: string; headlineAccent: string; description: string };
+  hero: {
+    eyebrow: string;
+    headline: string;
+    headlineKeyword: string;
+    headlineAccent: string;
+    description: string;
+  };
   professionals: {
     eyebrow: string;
     title: string;
     subtitle: string;
-    items: { name: string; role: string; description: string; image: string | null }[];
+    items: {
+      name: string;
+      role: string;
+      description: string;
+      image: string | null;
+      linkedin?: string;
+      linkedinLabel?: string;
+    }[];
   };
   corporatePartners: {
     eyebrow: string;
@@ -34,6 +47,8 @@ export interface PartnersDict {
     members: {
       name: string;
       role: string;
+      bio?: string;
+      linkedin?: string;
     }[];
     cta: string;
     studioLocation: string;
