@@ -10,10 +10,10 @@
       "label": "Principio Uno",
       "title": "Gobernanza",
       "titleLine2": "Estratégica",
-      "description": "Diseñamos arquitecturas de cumplimiento y flujos de trabajo auditables que dan a instituciones internacionales, consorcios científicos y gestores de fondos la trazabilidad financiera necesaria para operar con cero hallazgos fiscales.",
+      "description": "Diseñamos arquitecturas de cumplimiento y flujos de trabajo auditables que aportan trazabilidad financiera y control operativo por hitos cerrados en proyectos técnicos binacionales.",
       "deliverables": [
         "Ingeniería de procesos institucionales",
-        "Elegibilidad para fondos internacionales",
+        "Seguimiento operativo por hitos cerrados",
         "Arquitectura de cumplimiento",
         "Sistemas de trazabilidad financiera"
       ],
@@ -29,7 +29,7 @@
         "Dashboards de inteligencia de negocio",
         "Automatización de flujos RevOps",
         "Digitalización de procesos",
-        "Recuperación del 40% del tiempo estratégico"
+        "Trazabilidad operativa en tiempo real"
       ],
       "ctaLabel": "Nuestra metodología"
     },
@@ -49,9 +49,9 @@
     }
   ],
   "cta": {
-    "eyebrow": "Explorar",
-    "headline": "Conocé nuestros\nplanes",
-    "description": "Descubrí soluciones institucionales a medida y encontrá el camino que se ajusta a tu visión.",
+    "eyebrow": "Conversación Inicial",
+    "headline": "Evaluamos el\nencaje real",
+    "description": "Trabajamos en sprints de 2 a 6 meses con alcances acotados, hitos cerrados y honorarios fijos.",
     "displayText": "next",
     "globalReachTitle": "Alcance Global",
     "globalReachDescription": "Extendiendo la excelencia operacional a través de continentes, conectando instituciones con resultados en todo el mundo.",

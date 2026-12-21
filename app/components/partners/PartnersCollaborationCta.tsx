@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { PartnersDict } from "@/app/dictionaries/partners/types";
 import styles from "./Partners.module.css";
 
@@ -7,6 +6,8 @@ interface PartnersCollaborationCtaProps {
 }
 
 export function PartnersCollaborationCta({ dict }: PartnersCollaborationCtaProps) {
+  const scheduleIsExternal = dict.allyBox.scheduleCta.href.startsWith("http");
+
   return (
     <section className={styles.ctaSection}>
       <div className={styles.ctaInner}>
@@ -28,12 +29,17 @@ export function PartnersCollaborationCta({ dict }: PartnersCollaborationCtaProps
           <h3 className={styles.allyBoxTitle}>{dict.allyBox.title}</h3>
           <p className={styles.allyBoxDesc}>{dict.allyBox.description}</p>
           <div className={styles.allyBoxActions}>
-            <Link href={dict.allyBox.emailCta.href} className={styles.allyBtnPrimary}>
+            <a href={dict.allyBox.emailCta.href} className={styles.allyBtnPrimary}>
               {dict.allyBox.emailCta.label}
-            </Link>
-            <Link href={dict.allyBox.scheduleCta.href} className={styles.allyBtnSecondary}>
+            </a>
+            <a
+              href={dict.allyBox.scheduleCta.href}
+              target={scheduleIsExternal ? "_blank" : undefined}
+              rel={scheduleIsExternal ? "noopener noreferrer" : undefined}
+              className={styles.allyBtnSecondary}
+            >
               {dict.allyBox.scheduleCta.label}
-            </Link>
+            </a>
           </div>
         </div>
       </div>

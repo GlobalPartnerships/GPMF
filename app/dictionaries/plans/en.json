@@ -1,31 +1,31 @@
 {
-  "eyebrow": "Pricing",
-  "headlinePart1": "Choose your",
-  "headlineAccent": "plan.",
-  "subtitle": "Tailored strategic solutions for teams of every scale — from growing enterprises to bespoke engagements.",
+  "eyebrow": "Engagement Model",
+  "headlinePart1": "2-to-6-month sprints with",
+  "headlineAccent": "closed milestones.",
+  "subtitle": "We assess real strategic fit before presenting a proposal. Every mandate runs with bounded scope, measurable milestones, and fixed fees agreed upfront.",
   "tabs": {
-    "enterprise": "Enterprise",
-    "custom": "Custom"
+    "enterprise": "Sell-Side",
+    "custom": "Buy-Side"
   },
   "sideText": {
     "line1": "Global Partnerships &",
     "line2": "Multidisciplinary Firm"
   },
-  "cta": "Get in Touch",
+  "cta": "Schedule Initial Conversation",
   "emptyState": {
-    "standard": "At GPMF, standard plans are coming soon. Stay tuned.",
-    "custom": "At GPMF, custom plans are coming soon. Stay tuned."
+    "standard": "Tailored fixed-fee proposals defined after an initial conversation.",
+    "custom": "Tailored fixed-fee proposals defined after an initial conversation."
   },
   "diagnosisCta": {
-    "eyebrow": "Where to begin",
-    "headline": "Don't know what",
-    "headlineAccent": "to pick?",
-    "body": "Start simply — take one of our brief assessments. Ten minutes tells us where your organisation stands, and which of our methods it actually needs.",
-    "ctaLabel": "Diagnosis",
-    "footnote": "No account required · 10 minutes"
+    "eyebrow": "Initial Conversation",
+    "headline": "We assess real fit",
+    "headlineAccent": "before proposing.",
+    "body": "Tell us about your technical project in Colombia or the European supplier you need. We work with clear scope, measurable milestones, and fixed fees.",
+    "ctaLabel": "Start Initial Assessment",
+    "footnote": "2–6 month sprints · Fixed fees per milestone"
   },
   "meta": {
-    "title": "Plans & Pricing | GPMF",
-    "description": "Explore GPMF strategic consulting plans — from diagnostics and sprints to executive partnerships."
+    "title": "Engagement Model | GPMF",
+    "description": "2-to-6-month sprints with closed milestones and fixed fees for technical mandates between Europe and Latin America."
   }
 }

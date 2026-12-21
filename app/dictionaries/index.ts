@@ -34,34 +34,10 @@ const loaders: {
     de: () => import("./home/de.json").then((m) => m.default as DictMap["home"]),
   },
   plans: {
-    es: () => Promise.all([
-      import("./plans/es.json").then((m) => m.default),
-      import("./plans/plan-1/es.json").then((m) => m.default),
-      import("./plans/plan-2/es.json").then((m) => m.default),
-      import("./plans/plan-3/es.json").then((m) => m.default),
-      import("./plans/plan-4/es.json").then((m) => m.default),
-    ]).then(([page, p1, p2, p3, p4]) => ({ ...page, plans: [p1, p2, p3, p4] }) as DictMap["plans"]),
-    en: () => Promise.all([
-      import("./plans/en.json").then((m) => m.default),
-      import("./plans/plan-1/en.json").then((m) => m.default),
-      import("./plans/plan-2/en.json").then((m) => m.default),
-      import("./plans/plan-3/en.json").then((m) => m.default),
-      import("./plans/plan-4/en.json").then((m) => m.default),
-    ]).then(([page, p1, p2, p3, p4]) => ({ ...page, plans: [p1, p2, p3, p4] }) as DictMap["plans"]),
-    fr: () => Promise.all([
-      import("./plans/fr.json").then((m) => m.default),
-      import("./plans/plan-1/fr.json").then((m) => m.default),
-      import("./plans/plan-2/fr.json").then((m) => m.default),
-      import("./plans/plan-3/fr.json").then((m) => m.default),
-      import("./plans/plan-4/fr.json").then((m) => m.default),
-    ]).then(([page, p1, p2, p3, p4]) => ({ ...page, plans: [p1, p2, p3, p4] }) as DictMap["plans"]),
-    de: () => Promise.all([
-      import("./plans/de.json").then((m) => m.default),
-      import("./plans/plan-1/de.json").then((m) => m.default),
-      import("./plans/plan-2/de.json").then((m) => m.default),
-      import("./plans/plan-3/de.json").then((m) => m.default),
-      import("./plans/plan-4/de.json").then((m) => m.default),
-    ]).then(([page, p1, p2, p3, p4]) => ({ ...page, plans: [p1, p2, p3, p4] }) as DictMap["plans"]),
+    es: () => import("./plans/es.json").then((m) => ({ ...m.default, plans: [] }) as DictMap["plans"]),
+    en: () => import("./plans/en.json").then((m) => ({ ...m.default, plans: [] }) as DictMap["plans"]),
+    fr: () => import("./plans/fr.json").then((m) => ({ ...m.default, plans: [] }) as DictMap["plans"]),
+    de: () => import("./plans/de.json").then((m) => ({ ...m.default, plans: [] }) as DictMap["plans"]),
   },
   pilars: {
     es: () => import("./pilars/es.json").then((m) => m.default as DictMap["pilars"]),

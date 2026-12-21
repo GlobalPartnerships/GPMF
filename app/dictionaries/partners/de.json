@@ -1,155 +1,111 @@
 {
   "meta": {
-    "title": "Verbündete & Partner | GPMF",
-    "description": "Ein multidisziplinäres Netzwerk aus Experten und Unternehmensfirmen, das die Wirkung von GPMF bei jedem Projekt verstärkt."
+    "title": "Team & Spezialisten | GPMF",
+    "description": "Gründerinnen und assoziierte Spezialisten für technische Expansion, europäischen Marktzugang, Daten und Finanzen."
   },
   "hero": {
-    "eyebrow": "Strategische Allianzen",
-    "headline": "Netzwerk von",
-    "headlineKeyword": "Spezialisten.",
-    "headlineAccent": "Ein Ökosystem, das unsere Wirkung verstärkt.",
-    "description": "Wir glauben an kollektive Intelligenz. GPMF operiert unter einem multidisziplinären Expertennetzwerk-Modell. Wir aktivieren spezialisierte Senior-Berater basierend auf dem spezifischen Bedarf jedes Projekts und verbinden das genaue Talent, das Ihre Herausforderung erfordert."
+    "eyebrow": "Team & Spezialisten",
+    "headline": "Direkte Führung und",
+    "headlineKeyword": "Spezialisten",
+    "headlineAccent": "für jedes Projekt.",
+    "description": "GPMF ist eine in Kolumbien eingetragene Boutique-Beratung mit Partnerinnen in Bogotá, Clermont-Ferrand und Montreal. Wir setzen jedes Mandat direkt um und binden Spezialisten für Technologie, Finanzen und europäischen Marktzugang bedarfsgerecht ein."
+  },
+  "team": {
+    "eyebrow": "Gründerinnen",
+    "headlinePart1": "Direkte Führung",
+    "headlineAccent": "ohne Zwischenhändler.",
+    "description": "Ihr Projekt wird direkt von unseren Gründerinnen gesteuert — auf Basis früherer Führungserfahrung in deutschem Treuhandmanagement, Wissenschaftskooperation und europäischen Technologieprojekten.",
+    "members": [
+      {
+        "name": "Marcela Sánchez Vargas",
+        "role": "Gründungspartnerin · Strategische Leitung (Bogotá, Kolumbien)",
+        "bio": "Mathematikstudium (UPN) und Master in Interkultureller Bildung (Absolventin · Freie Universität Berlin). Ehemalige Verwaltungsdirektorin des Kolumbianisch-Deutschen Exzellenzzentrums für Meereswissenschaften (CEMarin) und ehemalige Koordinatorin für Europa- & Nordamerika-Abkommen bei Colciencias. Sprecherin beim Horasis Global Summit 2026.",
+        "linkedin": "https://www.linkedin.com/in/marcelasanchezintercultural/"
+      },
+      {
+        "name": "Adriana Sánchez Halleux",
+        "role": "Gründungspartnerin · Technische Qualität & Innovation (Clermont-Ferrand, Frankreich)",
+        "bio": "Agraringenieurin und Master der Universidad Nacional de Colombia. Koordinatorin europäischer KI- und Agrarrobotik-Projekte innerhalb von AgroTechnoPôle / dem europäischen Konsortium AgrifoodTEF (€30M · Horizon Europe) in Frankreich.",
+        "linkedin": "https://www.linkedin.com/in/adrianasancheztechforesight/"
+      }
+    ],
+    "cta": "LinkedIn",
+    "studioLocation": "Rechtssitz: Bogotá, CO · Partnerinnen in Kolumbien, Frankreich & Kanada"
   },
   "professionals": {
-    "eyebrow": "Strategische Allianzen",
-    "title": "Netzwerk von Spezialisten",
-    "subtitle": "Expertentalent, das wir bedarfsorientiert für jede Projektherausforderung integrieren.",
+    "eyebrow": "Operatives Netzwerk",
+    "title": "Assoziierte Spezialisten",
+    "subtitle": "Erfahrene Fachkräfte, die wir bedarfsgerecht für Technologie, europäischen Marktzugang und Finanzen einbinden.",
     "items": [
       {
         "name": "Natalia Sánchez",
-        "role": "Projektmanagerin in Tech & Data Analytics",
-        "description": "Expertin für Technologieprojektmanagement und Datenanalyse für den kanadischen Markt. Leitet digitale Transformationsinitiativen mit Fokus auf messbare Ergebnisse.",
-        "image": "/professionals/natalia.jpg"
-      },
-      {
-        "name": "David Salazar",
-        "role": "Architekt & Designexperte",
-        "description": "Architekt mit Expertise in internationalem Architekturdesign und Transformationsprozessen für den Immobilien- und Gastgewerbesektor.",
-        "image": "/professionals/david-salazar.jpg"
+        "role": "Project Manager in Tech & Data Analytics (Montreal, Kanada)",
+        "description": "Expertin für technologisches Projektmanagement und Datenanalyse auf dem nordamerikanischen Markt. Leitet Initiativen zur digitalen Transformation mit messbaren Ergebnissen.",
+        "image": "/professionals/natalia.jpg",
+        "linkedin": "https://www.linkedin.com/in/nataliasanchezvprofessional/",
+        "linkedinLabel": "LinkedIn →"
       },
       {
         "name": "Matthias Halleux",
-        "role": "Strategischer Berater: Französischer Einzelhandel & Marktzugang",
-        "description": "Strategischer Berater für Marktzugang und Einzelhandel Frankreich, Verhandlungen und Gebietsexpansion. 15+ Jahre Erfahrung im Retail- und FMCG-Ökosystem in Frankreich.",
-        "image": "/professionals/matthias.jpg"
+        "role": "Strategischer Berater: Französischer Einzelhandel & Marktzugang (Frankreich)",
+        "description": "Strategischer Berater für Marktzugang und Einzelhandel in Frankreich, Verhandlungen und kommerzielle Expansion. Über 15 Jahre Erfahrung im europäischen Retail- und FMCG-Umfeld.",
+        "image": "/professionals/matthias.jpg",
+        "linkedin": "https://www.linkedin.com/in/matthias-halleux-2b3a6114a",
+        "linkedinLabel": "LinkedIn →"
       },
       {
         "name": "Nidian Díaz",
-        "role": "Prüfung & Finanzstrukturierung",
-        "description": "Spezialistin für Unternehmensrechnungswesen und strategische Prüfung. Stellt sicher, dass Expansionsprozesse und neue Geschäftsmodelle eine einwandfreie finanzielle Absicherung haben.",
-        "image": "/professionals/nidian.jpg"
-      },
-      {
-        "name": "Diego Quintero",
-        "role": "Politikwissenschaftler — Sicherheit & Öffentliche Politik",
-        "description": "Politischer Analyst mit Spezialisierung auf Sicherheit und öffentliche Politik. Bietet strategischen Kontext für Projekte, die ein Verständnis des politischen und regulatorischen Umfelds erfordern.",
-        "image": null
-      },
-      {
-        "name": "Esperanza Vargas",
-        "role": "Landwirtschaftliche Entwicklung & Nachhaltigkeit",
-        "description": "Visionärin des ländlichen und landwirtschaftlichen Sektors durch das Projekt La Finca La Granja. Bringt das technische und Feldwissen mit, das für Investitions- und Entwicklungsprojekte im Agrarbereich erforderlich ist.",
-        "image": "/professionals/esperanza.jpg"
-      },
-      {
-        "name": "Jorge Ordoñez",
-        "role": "Markenimage-Stratege & Künstlerischer Leiter",
-        "description": "Grafikdesigner mit mehr als 16 Jahren Karriere in Amerika und Europa. Spezialist für die Übersetzung von Unternehmenskonzepten in innovative visuelle Identitäten mit globaler Markenpositionierung.",
-        "image": "/professionals/jorge.jpg"
-      },
-      {
-        "name": "Carlos Santiusti",
-        "role": "Datenarchitektur & KI",
-        "description": "Systemingenieur, Datenarchitekt und Business-Analyst. Leitet den Einsatz von KI-Lösungen für Unternehmen.",
-        "image": "/professionals/carlos.jpg"
-      },
-      {
-        "name": "Aristides Sánchez",
-        "role": "Projektentwicklung & Gastgewerbe",
-        "description": "Führungskraft hinter der Positionierung von Casa Normandía. Experte für Ökosystementwicklung, Management von Erbeimmobilien und High-End-Hospitalitätsstrategien.",
-        "image": "/professionals/aristides.jpg"
-      },
-      {
-        "name": "David Junco",
-        "role": "Back-End-Entwickler",
-        "description": "Entwickler spezialisiert auf technologische Ökosysteme und Datenbanken. Entwirft und implementiert effiziente Softwarearchitekturen mit Python und TypeScript.",
-        "image": null
+        "role": "Wirtschaftsprüfung & Finanzstrukturierung (Kolumbien)",
+        "description": "Spezialistin für Unternehmensbuchhaltung und strategische Prüfung. Sichert eine saubere finanzielle Strukturierung bei Expansions- und Auslandsprojekten.",
+        "image": "/professionals/nidian.jpg",
+        "linkedin": "https://www.linkedin.com/company/auditores-contadores-audiconed-s-a-s",
+        "linkedinLabel": "LinkedIn (Audiconed) →"
       },
       {
         "name": "Fany Barrera",
-        "role": "Finanzen & Rechnungswesen",
-        "description": "Wirtschaftsprüferin spezialisiert auf solide Finanzstrukturierung für Expansionsprojekte und internationale Operationen.",
-        "image": "/professionals/fany.jpg"
-      },
-      {
-        "name": "Anyelin Pérez",
-        "role": "Business Intelligence — Prozess-Reengineering & operative Effizienz",
-        "description": "Spezialistin für Business Intelligence und Prozessoptimierung. Wandelt Daten in strategische Erkenntnisse um und verbessert die operative Effizienz von Unternehmen.",
-        "image": "/professionals/anyelin.jpg"
+        "role": "Finanzen & Rechnungswesen (Kolumbien)",
+        "description": "Zertifizierte Wirtschaftsprüferin mit Fokus auf Finanzstrukturierung für Expansionsprojekte und internationale Geschäftsabläufe.",
+        "image": "/professionals/fany.jpg",
+        "linkedin": "https://www.linkedin.com/in/fany-barrera-ibanez-2a895029",
+        "linkedinLabel": "LinkedIn →"
       }
     ]
   },
   "corporatePartners": {
-    "eyebrow": "Assoziierte Firmen",
-    "title": "Partner & Unternehmensfirmen",
-    "subtitle": "Spezialisierte Institutionen, die wir je nach Projekt integrieren.",
-    "badge": "Unternehmensfirma",
+    "eyebrow": "Assoziierte Kanzleien",
+    "title": "Unternehmenspartner",
+    "subtitle": "Spezialisierte Kanzleien, die wir je nach Projektumfang einbinden.",
+    "badge": "Assoziierte Kanzlei",
     "items": [
       {
-        "name": "Audiconet",
-        "description": "Firma spezialisiert auf Finanzprüfung und Buchhaltungsberatung für internationale Unternehmen."
+        "name": "Audiconed",
+        "description": "Auf Finanzprüfung und Rechnungslegungsberatung spezialisierte Kanzlei für international tätige Unternehmen."
       },
       {
-        "name": "Aparato",
-        "description": "Softwareentwicklungsagentur und maßgeschneiderte technologische Lösungen für Unternehmen."
-      },
-      {
-        "name": "Factor Visual",
-        "description": "Grafikdesign- und Branding-Studio spezialisiert auf visuelle Unternehmensidentität."
-      },
-      {
-        "name": "Epicerí Gourmet",
-        "description": "Unternehmen spezialisiert auf Gourmetprodukte und hochwertige gastronomische Beratung."
+        "name": "ChileTec",
+        "description": "Chilenischer Branchenverband der Technologieunternehmen, mit dem wir Chancen im Technologiekorridor Chile–Kolumbien koordinieren."
       }
     ]
   },
-  "team": {
-    "eyebrow": "Das Studio",
-    "headlinePart1": "Lernen Sie das",
-    "headlineAccent": "GPMF-Team kennen.",
-    "description": "Unsere Spezialisten vereinen Jahrzehnte kollektiver Weisheit im internationalen Geschäft — Strategen, Analysten, kulturelle Mediatoren und ehemalige Handelsbeamte unter einem Dach.",
-    "members": [
-      {
-        "name": "Marcela Sánchez Vargas",
-        "role": "Gründungsdirektorin · Strategischer Betrieb"
-      },
-      {
-        "name": "Adriana Sánchez Halleux",
-        "role": "AgTech & Innovationsstrategie"
-      }
-    ],
-    "cta": "LinkedIn",
-    "studioLocation": "Studio · Bogotá, CO"
-  },
   "cta": {
-    "eyebrow": "Erweiterte Zusammenarbeit",
-    "title": "Ein lebendiges Netzwerk für Hochrisiko- und Hochimpakt-Projekte.",
-    "description": "Wir aktivieren Squads je nach Herausforderung: Data Scientists, Rechtsexperten, wissenschaftliche Diplomaten, strategische Storyteller. Alles unter demselben Playbook integriert.",
+    "eyebrow": "Erstgespräch",
+    "title": "Wir prüfen die reale Passung, bevor wir ein Angebot vorlegen.",
+    "description": "Schildern Sie uns Ihr technisches Vorhaben in Kolumbien oder den gesuchten europäischen Hersteller. Wir arbeiten mit klarem Umfang, messbaren Meilensteinen und festen Honoraren.",
     "bullets": [
-      "Transnationale Teams koordiniert über drei Zeitzonen.",
-      "Flexible Verträge: Pod, Retainer oder Sprint-Beschleunigung.",
-      "Kulturelle und technische Due Diligence vor jeder Partnerschaft."
+      "Direkte Arbeitsweise auf Spanisch, Deutsch, Französisch und Englisch.",
+      "Umsetzung über feste Meilensteine mit lokaler Steuerung vor Ort.",
+      "Führungsreferenzen, Empfehlungsschreiben und institutionelle Referenzen (Deutschland und Kolumbien) auf formelle Anfrage verfügbar."
     ],
     "allyBox": {
-      "title": "Möchten Sie als Verbündeter beitreten?",
-      "description": "Wir suchen Firmen und Fachleute mit Boutique-DNA und ergebnisorientiertem Fokus. Wissenschaft, Technologie, Daten, Diplomatie und Expansion.",
+      "title": "Als Kooperationspartner mitwirken?",
+      "description": "Wir suchen ergebnisorientierte Kanzleien und Fachleute für technische, kommerzielle und finanzielle Mandate zwischen Europa und Lateinamerika.",
       "emailCta": {
-        "label": "Allianz beantragen",
-        "href": "mailto:contacto.gpmfsas@gmail.com?subject=Partnership%20GPMF"
+        "label": "Per E-Mail schreiben",
+        "href": "mailto:contacto.gpmfsas@gmail.com?subject=Alianza%20GPMF"
       },
       "scheduleCta": {
-        "label": "Gespräch planen",
-        "href": "/de/plans"
+        "label": "Gespräch vereinbaren",
+        "href": "https://calendar.app.google/8PBeDAz7zWKDmt2i6"
       }
     }
   }

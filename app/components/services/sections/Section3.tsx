@@ -68,7 +68,7 @@ export function Section3({ bagroundColor }: { bagroundColor: string }) {
                         <li>Tactical — targeted workshops: intercultural communication, international negotiation, pitching for Europe &amp; the US.</li>
                         <li>Managerial — executive leadership program: adaptive leadership, monthly group coaching, practical challenges.</li>
                         <li>Strategic — cultural transformation: M&amp;A integration, corporate DNA design, change management.</li>
-                        <li>Post-merger integration that cut turnover by 20% (Colombia–Germany).</li>
+                        <li>Bilateral operational coordination in Spanish, German, French, and English across Europe and Latin America.</li>
                         <li>Adaptive leadership for remote, multicultural teams across an international NGO.</li>
                     </ul>
                 </div>

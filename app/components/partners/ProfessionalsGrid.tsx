@@ -48,7 +48,7 @@ export function ProfessionalsGrid({ dict }: ProfessionalsGridProps) {
                     alt={person.name}
                     width={80}
                     height={80}
-                    className="object-cover w-full h-full"
+                    className="object-cover object-top w-full h-full"
                   />
                 </div>
               ) : (
@@ -57,6 +57,16 @@ export function ProfessionalsGrid({ dict }: ProfessionalsGridProps) {
               <h3 className={styles.cardName}>{person.name}</h3>
               <p className={styles.cardRole}>{person.role}</p>
               <p className={styles.cardDesc}>{person.description}</p>
+              {person.linkedin && (
+                <a
+                  href={person.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-auto pt-4 inline-flex items-center gap-1 text-[12px] font-semibold text-[#7A0F32] hover:underline"
+                >
+                  <span>{person.linkedinLabel ?? "LinkedIn →"}</span>
+                </a>
+              )}
             </article>
           ))}
         </div>

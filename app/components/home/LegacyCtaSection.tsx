@@ -3,9 +3,10 @@ import styles from "./LegacyCtaSection.module.css";
 
 interface LegacyCtaSectionProps {
   dict: HomeDict["legacy"];
+  lang?: string;
 }
 
-export function LegacyCtaSection({ dict }: LegacyCtaSectionProps) {
+export function LegacyCtaSection({ dict, lang = "es" }: LegacyCtaSectionProps) {
   return (
     <section id="cta-legacy" className={styles.section}>
       <div className={styles.container}>
@@ -66,22 +67,26 @@ export function LegacyCtaSection({ dict }: LegacyCtaSectionProps) {
               <p className={styles.description}>
                 {dict.description}
               </p>
-              <form className={styles.form}>
-                <label className={styles.srOnly} htmlFor="email">
-                  Email
-                </label>
-                <input
-                  id="email"
-                  type="email"
-                  placeholder={dict.ctaPlaceholder}
-                  className={styles.emailInput}
-                />
-                <button className={`btn-sweep ${styles.submitBtn}`}>
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-6">
+                <a
+                  href="https://calendar.app.google/8PBeDAz7zWKDmt2i6"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center rounded-full bg-[#7A0F32] hover:bg-[#8F123B] text-white px-7 py-3.5 text-[11px] uppercase tracking-[0.2em] font-semibold transition-colors text-center"
+                >
                   <span>{dict.ctaButton}</span>
-                </button>
-              </form>
+                </a>
+                <a
+                  href="mailto:contacto.gpmfsas@gmail.com?subject=Consulta%20GPMF"
+                  className="inline-flex items-center justify-center rounded-full border border-foreground/25 hover:border-[#7A0F32] text-foreground hover:text-[#7A0F32] px-7 py-3.5 text-[11px] uppercase tracking-[0.2em] font-semibold transition-colors text-center"
+                >
+                  <span>{dict.ctaPlaceholder}</span>
+                </a>
+              </div>
               <p className={styles.note}>
-                {dict.note}
+                <a href={`/${lang}/diagnosis`} className="underline hover:text-[#7A0F32] transition-colors">
+                  {dict.note}
+                </a>
               </p>
             </div>
           </div>

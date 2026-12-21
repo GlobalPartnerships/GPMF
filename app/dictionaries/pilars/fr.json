@@ -10,10 +10,10 @@
       "label": "Premier Principe",
       "title": "Gouvernance",
       "titleLine2": "Stratégique",
-      "description": "Nous concevons des architectures de conformité et des flux de travail auditables qui offrent aux institutions internationales, aux consortiums scientifiques et aux gestionnaires de fonds la traçabilité financière nécessaire pour opérer sans aucune anomalie fiscale.",
+      "description": "Nous concevons des architectures de conformité et des flux de travail auditables assurant traçabilité financière et pilotage par jalons fermés pour les projets techniques binationaux.",
       "deliverables": [
         "Ingénierie des processus institutionnels",
-        "Éligibilité aux fonds internationaux",
+        "Suivi opérationnel par jalons fermés",
         "Architecture de conformité",
         "Systèmes de traçabilité financière"
       ],
@@ -29,7 +29,7 @@
         "Tableaux de bord de Business Intelligence",
         "Automatisation des flux RevOps",
         "Digitalisation des processus",
-        "Récupération de 40% du temps stratégique"
+        "Traçabilité opérationnelle en temps réel"
       ],
       "ctaLabel": "Notre méthodologie"
     },
@@ -49,9 +49,9 @@
     }
   ],
   "cta": {
-    "eyebrow": "Explorer",
-    "headline": "Découvrez nos\noffres",
-    "description": "Découvrez des solutions institutionnelles sur mesure et trouvez le chemin qui correspond à votre vision.",
+    "eyebrow": "Échange Initial",
+    "headline": "Évaluer\nl'adéquation réelle",
+    "description": "Nous travaillons en sprints de 2 à 6 mois avec périmètres clairs, jalons fermés et honoraires fixes.",
     "displayText": "next",
     "globalReachTitle": "Portée Mondiale",
     "globalReachDescription": "Étendre l'excellence opérationnelle à travers les continents, connectant les institutions aux résultats dans le monde entier.",

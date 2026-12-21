@@ -16,31 +16,29 @@ export function HeroSection({ dict, lang }: HeroSectionProps) {
             <span className="tick text-[11px] tracking-[0.28em] uppercase text-burgundy font-semibold">
               {dict.eyebrow}
             </span>
-            <h1 className="font-serif text-[56px] lg:text-[76px] leading-[1.02] tracking-[-0.02em] font-bold mt-8 mb-10">
+            <h1 className="font-serif text-[36px] sm:text-[46px] lg:text-[52px] leading-[1.12] tracking-[-0.02em] font-bold mt-6 mb-8">
               {dict.headlinePart1.split("\n").map((line, i) => (
                 <span key={i}>
                   {i > 0 && <br />}
                   {line}
                 </span>
-              ))}
-              <br />
-              <span className="italic font-medium text-burgundy">{dict.headlineAccent}</span>
-              <br />
+              ))}{" "}
+              <span className="italic font-medium text-burgundy">{dict.headlineAccent}</span>{" "}
               {dict.headlinePart3}
             </h1>
-            <p className="text-[19px] leading-[1.6] text-surface-variant mb-12 max-w-lg">
+            <p className="text-[16px] sm:text-[18px] leading-[1.65] text-surface-variant mb-10 max-w-xl">
               {dict.description}
             </p>
-            <div className="flex flex-col sm:flex-row items-start gap-8">
+            <div className="flex flex-col sm:flex-row items-start gap-6 sm:gap-8">
               <a
-                href={`/${lang}/plans`}
-                className="btn-sweep bg-burgundy text-white px-10 py-5 text-[12px] uppercase tracking-[0.22em] rounded-sm"
+                href={`/${lang}/diagnosis`}
+                className="btn-sweep bg-burgundy text-white px-8 py-4 text-[12px] uppercase tracking-[0.22em] rounded-full font-semibold"
               >
                 <span>{dict.ctaPrimary}</span>
               </a>
               <a
-                href={`/${lang}/diagnosis`}
-                className="group inline-flex items-center gap-3 py-5 text-[12px] uppercase tracking-[0.22em]"
+                href="#principles"
+                className="group inline-flex items-center gap-3 py-4 text-[12px] uppercase tracking-[0.22em]"
               >
                 <span className="border-b border-foreground/60 pb-1 group-hover:text-burgundy group-hover:border-burgundy transition-colors">
                   {dict.ctaSecondary}
@@ -51,11 +49,11 @@ export function HeroSection({ dict, lang }: HeroSectionProps) {
               </a>
             </div>
 
-            <div className="mt-20 grid grid-cols-3 gap-10 max-w-md">
+            <div className="mt-16 grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-8 max-w-2xl pt-8 border-t border-foreground/10">
               {dict.stats.map((stat) => (
                 <div key={stat.value}>
-                  <p className="font-serif text-3xl text-burgundy">{stat.value}</p>
-                  <p className="text-[10px] tracking-[0.22em] uppercase text-surface-variant mt-2 whitespace-pre-line">
+                  <p className="font-serif text-2xl sm:text-3xl text-burgundy font-bold">{stat.value}</p>
+                  <p className="text-[10px] tracking-[0.14em] uppercase text-surface-variant mt-2 leading-snug whitespace-pre-line">
                     {stat.label}
                   </p>
                 </div>

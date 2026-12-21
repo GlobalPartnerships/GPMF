@@ -10,10 +10,10 @@
       "label": "Erstes Prinzip",
       "title": "Strategische",
       "titleLine2": "Governance",
-      "description": "Wir entwerfen Compliance-Architekturen und prüfbare Arbeitsabläufe, die internationalen Institutionen, wissenschaftlichen Konsortien und Fondsmanagern die finanzielle Rückverfolgbarkeit bieten, die sie für einen Betrieb ohne Beanstandungen benötigen.",
+      "description": "Wir entwerfen Compliance-Architekturen und prüfbare Arbeitsabläufe für finanzielle Nachvollziehbarkeit und feste Meilensteinsteuerung in binationalen Technikprojekten.",
       "deliverables": [
         "Institutionelles Prozess-Engineering",
-        "Internationale Förderfähigkeit",
+        "Operative Steuerung über feste Meilensteine",
         "Compliance-Architektur",
         "Systeme zur finanziellen Rückverfolgbarkeit"
       ],
@@ -29,7 +29,7 @@
         "Business-Intelligence-Dashboards",
         "Automatisierung von RevOps-Workflows",
         "Prozessdigitalisierung",
-        "40% Rückgewinnung strategischer Zeit"
+        "Operative Echtzeit-Nachvollziehbarkeit"
       ],
       "ctaLabel": "Unsere Methodik"
     },
@@ -49,9 +49,9 @@
     }
   ],
   "cta": {
-    "eyebrow": "Entdecken",
-    "headline": "Entdecken Sie\nunsere Angebote",
-    "description": "Entdecken Sie maßgeschneiderte institutionelle Lösungen und finden Sie den Weg, der zu Ihrer Vision passt.",
+    "eyebrow": "Erstgespräch",
+    "headline": "Reale Passung\nprüfen",
+    "description": "Wir arbeiten in Sprints von 2 bis 6 Monaten mit klarem Umfang, festen Meilensteinen und Festhonoraren.",
     "displayText": "next",
     "globalReachTitle": "Globale Reichweite",
     "globalReachDescription": "Operationelle Exzellenz über Kontinente hinweg erweitern und Institutionen weltweit mit Ergebnissen verbinden.",
