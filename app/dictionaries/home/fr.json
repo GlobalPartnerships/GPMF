@@ -136,8 +136,8 @@
         "number": "N° 03",
         "category": "Opération Propre · GPMF S.A.S.",
         "title": "Laboratoire opérationnel propre (Casa Normandía)",
-        "description": "Systématisation complète de notre opération d'hôtellerie à Bogotá via des flux automatisés (Zapier, Google Apps Script et tableaux de bord financiers en temps réel), éliminant les tâches manuelles répétitives.",
-        "cta": "Voir l'opération",
+        "description": "Structuration intégrale de notre opération d'hôtellerie d'affaires à Bogotá : standardisation des processus, conformité réglementaire et fiscale stricte (RNT, SIRE, DIAN), canal de réservation directe avec conciergerie numérique et gouvernance financière auditable.",
+        "cta": "Voir l'opération →",
         "link": "https://globalpartnerships.github.io/casa-normandia/index.html"
       },
       {
@@ -147,6 +147,28 @@
         "description": "Accompagnement opérationnel en Colombie pour une entreprise chilienne de technologie de la santé. Références institutionnelles disponibles sur demande formelle.",
         "cta": "GPMF S.A.S.",
         "link": ""
+      }
+    ]
+  },
+  "leadership": {
+    "eyebrow": "Direction Exécutive",
+    "headline": "Direction directe assurée par Marcela Sánchez Vargas et Adriana Sánchez Halleux",
+    "subtitle": "Siège légal : Bogotá, Colombie · Associées résidant en Colombie, France et Canada.",
+    "ctaLabel": "Voir l'équipe et les spécialistes",
+    "cards": [
+      {
+        "name": "Marcela Sánchez Vargas",
+        "role": "Associée Fondatrice · Bogotá, Colombie",
+        "bio": "Formation en Mathématiques (UPN) et Master en Éducation Interculturelle (Alumna · Freie Universität Berlin). Ancienne Directrice Administrative du Centre d'Excellence Colombo-Allemand en Sciences Marines (CEMarin) et ancienne coordinatrice des conventions Europe & Amérique du Nord chez Colciencias. Intervenante au Horasis Global Summit 2026.",
+        "linkedin": "https://www.linkedin.com/in/marcelasanchezintercultural/",
+        "linkedinLabel": "LinkedIn →"
+      },
+      {
+        "name": "Adriana Sánchez Halleux",
+        "role": "Associée Fondatrice · Clermont-Ferrand, France",
+        "bio": "Ingénieure Agricole et Master de l'Universidad Nacional de Colombia. Coordinatrice de projets européens d'intelligence artificielle et de robotique agricole au sein d'AgroTechnoPôle / du consortium européen AgrifoodTEF (30 M€ · Horizon Europe) en France.",
+        "linkedin": "https://www.linkedin.com/in/adrianasancheztechforesight/",
+        "linkedinLabel": "LinkedIn →"
       }
     ]
   },

@@ -136,8 +136,8 @@
         "number": "N° 03",
         "category": "In-House Operation · GPMF S.A.S.",
         "title": "In-house operational lab (Casa Normandía)",
-        "description": "End-to-end systematization of our hospitality operation in Bogotá using automated workflows (Zapier, Google Apps Script, and real-time financial dashboards), eliminating repetitive manual tasks.",
-        "cta": "View operation",
+        "description": "Comprehensive structuring of our corporate hospitality operation in Bogotá: process standardization, strict regulatory and tax compliance (RNT, SIRE, DIAN), direct booking channel with digital concierge, and auditable financial governance.",
+        "cta": "View the operation →",
         "link": "https://globalpartnerships.github.io/casa-normandia/index.html"
       },
       {
@@ -147,6 +147,28 @@
         "description": "Operational field support in Colombia for a Chilean health-technology firm. Institutional references available upon formal request.",
         "cta": "GPMF S.A.S.",
         "link": ""
+      }
+    ]
+  },
+  "leadership": {
+    "eyebrow": "Executive Leadership",
+    "headline": "Direct leadership by Marcela Sánchez Vargas and Adriana Sánchez Halleux",
+    "subtitle": "Legal HQ: Bogotá, Colombia · Founding partners resident in Colombia, France, and Canada.",
+    "ctaLabel": "View team & specialists",
+    "cards": [
+      {
+        "name": "Marcela Sánchez Vargas",
+        "role": "Founding Partner · Bogotá, Colombia",
+        "bio": "Background in Mathematics (UPN) and M.A. in Intercultural Education (Alumna · Freie Universität Berlin). Former Administrative Director of the Colombian-German Center of Excellence in Marine Sciences (CEMarin) and former Europe & North America agreements coordinator at Colciencias. Speaker at Horasis Global Summit 2026.",
+        "linkedin": "https://www.linkedin.com/in/marcelasanchezintercultural/",
+        "linkedinLabel": "LinkedIn →"
+      },
+      {
+        "name": "Adriana Sánchez Halleux",
+        "role": "Founding Partner · Clermont-Ferrand, France",
+        "bio": "Agricultural Engineer and M.Sc. from Universidad Nacional de Colombia. Coordinator of European artificial intelligence and agricultural robotics projects within AgroTechnoPôle / the European AgrifoodTEF consortium (€30M · Horizon Europe) in France.",
+        "linkedin": "https://www.linkedin.com/in/adrianasancheztechforesight/",
+        "linkedinLabel": "LinkedIn →"
       }
     ]
   },

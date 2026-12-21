@@ -104,7 +104,7 @@ export function CaseStudiesSection({ dict }: CaseStudiesSectionProps) {
                       {c.cta}
                     </span>
                   </div>
-                  {c.link && (
+                  {c.link && !c.cta.includes("→") && (
                     <svg className="w-5 h-5 text-white/60 group-hover:text-rose-dim transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 17L17 7M17 7H7M17 7v10" />
                     </svg>

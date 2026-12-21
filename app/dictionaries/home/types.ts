@@ -65,6 +65,19 @@ export interface HomeDict {
       link: string;
     }[];
   };
+  leadership: {
+    eyebrow: string;
+    headline: string;
+    subtitle?: string;
+    ctaLabel: string;
+    cards: {
+      name: string;
+      role: string;
+      bio: string;
+      linkedin: string;
+      linkedinLabel: string;
+    }[];
+  };
   legacy: {
     eyebrow: string;
     headline: string;

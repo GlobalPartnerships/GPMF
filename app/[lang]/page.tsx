@@ -5,8 +5,7 @@ import { TrustedByMarquee } from "@/app/components/home/TrustedByMarquee";
 import { PrinciplesSection } from "@/app/components/home/PrinciplesSection";
 import { MethodologySection } from "@/app/components/home/MethodologySection";
 import { CaseStudiesSection } from "@/app/components/home/CaseStudiesSection";
-import { TeamSection } from "@/app/components/home/TeamSection";
-import { ProfessionalsGrid } from "@/app/components/partners/ProfessionalsGrid";
+import { HomeLeadershipSection } from "@/app/components/home/HomeLeadershipSection";
 import { LegacyCtaSection } from "@/app/components/home/LegacyCtaSection";
 import { RevealObserver } from "@/app/components/home/RevealObserver";
 
@@ -17,10 +16,7 @@ export default async function HomePage({ params }: PageParams) {
 
   if (!hasLocale(lang)) notFound();
 
-  const [dict, partnersDict] = await Promise.all([
-    getDictionary(lang as Locale, "home"),
-    getDictionary(lang as Locale, "partners"),
-  ]);
+  const dict = await getDictionary(lang as Locale, "home");
 
   return (
     <>
@@ -30,8 +26,7 @@ export default async function HomePage({ params }: PageParams) {
       <PrinciplesSection dict={dict.principles} lang={lang} />
       <MethodologySection dict={dict.methodology} />
       <CaseStudiesSection dict={dict.caseStudies} />
-      <TeamSection dict={partnersDict.team} lang={lang} />
-      <ProfessionalsGrid dict={partnersDict.professionals} />
+      <HomeLeadershipSection dict={dict.leadership} lang={lang} />
       <LegacyCtaSection dict={dict.legacy} lang={lang} />
     </>
   );

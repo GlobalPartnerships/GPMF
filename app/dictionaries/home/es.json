@@ -136,8 +136,8 @@
         "number": "N° 03",
         "category": "Operación Propia · GPMF S.A.S.",
         "title": "Laboratorio operativo propio (Casa Normandía)",
-        "description": "Sistematización completa de nuestra operación de hospitalidad en Bogotá mediante flujos automatizados (Zapier, Google Apps Script y tableros financieros en tiempo real), eliminando tareas manuales repetitivas.",
-        "cta": "Ver operación",
+        "description": "Estructuración integral de nuestra operación de hospitalidad corporativa en Bogotá: estandarización de procesos, cumplimiento normativo y fiscal estricto (RNT, SIRE, DIAN), canal de reserva directa con conserjería digital y gobernanza financiera auditable.",
+        "cta": "Ver la operación →",
         "link": "https://globalpartnerships.github.io/casa-normandia/index.html"
       },
       {
@@ -147,6 +147,28 @@
         "description": "Acompañamiento operativo en Colombia para una firma chilena de tecnología en salud. Referencias institucionales disponibles bajo solicitud formal.",
         "cta": "GPMF S.A.S.",
         "link": ""
+      }
+    ]
+  },
+  "leadership": {
+    "eyebrow": "Equipo Directivo",
+    "headline": "Dirección directa a cargo de Marcela Sánchez Vargas y Adriana Sánchez Halleux",
+    "subtitle": "Sede legal: Bogotá, Colombia · Socias residentes en Colombia, Francia y Canadá.",
+    "ctaLabel": "Ver equipo y especialistas",
+    "cards": [
+      {
+        "name": "Marcela Sánchez Vargas",
+        "role": "Socia Fundadora · Bogotá, Colombia",
+        "bio": "Formación en Matemáticas (UPN) y Maestría en Educación Intercultural (Alumna · Freie Universität Berlin). Ex Directora Administrativa del Centro de Excelencia Colombo-Alemán en Ciencias Marinas (CEMarin) y ex coordinadora de convenios Europa y Norteamérica en Colciencias. Speaker en Horasis Global Summit 2026.",
+        "linkedin": "https://www.linkedin.com/in/marcelasanchezintercultural/",
+        "linkedinLabel": "LinkedIn →"
+      },
+      {
+        "name": "Adriana Sánchez Halleux",
+        "role": "Socia Fundadora · Clermont-Ferrand, Francia",
+        "bio": "Ingeniera Agrícola y Magíster de la Universidad Nacional de Colombia. Coordinadora de proyectos europeos de inteligencia artificial y robótica agrícola dentro de AgroTechnoPôle / consorcio europeo AgrifoodTEF (€30M · Horizon Europe) en Francia.",
+        "linkedin": "https://www.linkedin.com/in/adrianasancheztechforesight/",
+        "linkedinLabel": "LinkedIn →"
       }
     ]
   },
