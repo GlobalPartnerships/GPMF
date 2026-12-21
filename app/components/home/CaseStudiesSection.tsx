@@ -10,10 +10,9 @@ interface CaseStudiesSectionProps {
 }
 
 const caseImages = [
+  "/images/pack_imagenes_web/18_caso_estudio_casa_normandia.jpg",
   "/images/pack_imagenes_web/09_marcela_panel_daad_alemania.png",
   "/images/pack_imagenes_web/19_caso_estudio_agrotech.jpg",
-  "/images/pack_imagenes_web/18_caso_estudio_casa_normandia.jpg",
-  "/images/pack_imagenes_web/14_reunion_prochile_softlanding.jpg",
 ];
 
 export function CaseStudiesSection({ dict }: CaseStudiesSectionProps) {
@@ -83,9 +82,6 @@ export function CaseStudiesSection({ dict }: CaseStudiesSectionProps) {
                 <div className="absolute top-6 left-6 right-6 flex justify-between text-[10px] tracking-[0.2em] uppercase text-white/90 font-medium z-10 drop-shadow">
                   <span>{c.number}</span>
                   <span>{c.category}</span>
-                </div>
-                <div className="absolute bottom-6 left-6 right-6 font-serif italic text-white text-xl z-10 drop-shadow-md">
-                  {c.title}
                 </div>
               </div>
               <div className="p-8 sm:p-10 flex flex-col justify-between flex-1">

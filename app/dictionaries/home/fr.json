@@ -118,22 +118,6 @@
     "cases": [
       {
         "number": "N° 01",
-        "category": "Parcours Antérieur · Allemagne & Colombie",
-        "title": "Gestion fiduciaire Allemagne & Colombie",
-        "description": "En tant que Directrice Administrative du Centre d'Excellence Colombo-Allemand en Sciences Marines (CEMarin, parcours antérieur), Marcela Sánchez a administré plus de 500 000 € de fonds de coopération allemande (DAAD et BMBF) pendant 7 années consécutives avec zéro anomalie d'audit, et coordonné l'alliance ColombiaCONNECT (1 M€).",
-        "cta": "Parcours Exécutif Antérieur",
-        "link": ""
-      },
-      {
-        "number": "N° 02",
-        "category": "Parcours Antérieur · France / Horizon Europe",
-        "title": "Infrastructure technologique européenne",
-        "description": "Adriana Sánchez Halleux coordonne des infrastructures européennes d'intelligence artificielle et de robotique agricole au sein d'AgroTechnoPôle / du consortium européen AgrifoodTEF (30 M€ · Horizon Europe) en France.",
-        "cta": "AgroTechnoPôle · AgrifoodTEF",
-        "link": ""
-      },
-      {
-        "number": "N° 03",
         "category": "Opération Propre · GPMF S.A.S.",
         "title": "Laboratoire opérationnel propre (Casa Normandía)",
         "description": "Structuration intégrale de notre opération d'hôtellerie d'affaires à Bogotá : standardisation des processus, conformité réglementaire et fiscale stricte (RNT, SIRE, DIAN), canal de réservation directe avec conciergerie numérique et gouvernance financière auditable.",
@@ -141,32 +125,40 @@
         "link": "https://globalpartnerships.github.io/casa-normandia/index.html"
       },
       {
-        "number": "N° 04",
-        "category": "Cas Sectoriel · GPMF S.A.S.",
-        "title": "Corridor Chili & Colombie (Cas sectoriel)",
-        "description": "Accompagnement opérationnel en Colombie pour une entreprise chilienne de technologie de la santé. Références institutionnelles disponibles sur demande formelle.",
-        "cta": "GPMF S.A.S.",
+        "number": "N° 02",
+        "category": "Parcours Antérieur · Allemagne & Colombie",
+        "title": "Gestion fiduciaire Allemagne & Colombie",
+        "description": "En tant que Directrice Administrative du Centre d'Excellence Colombo-Allemand en Sciences Marines (CEMarin, parcours antérieur), Marcela Sánchez a administré plus de 500 000 € de fonds de coopération allemande (DAAD et BMBF) pendant 7 années consécutives avec zéro anomalie d'audit, et coordonné l'alliance ColombiaCONNECT (1 M€).",
+        "cta": "Parcours Exécutif Antérieur",
+        "link": ""
+      },
+      {
+        "number": "N° 03",
+        "category": "Parcours Antérieur · France / Horizon Europe",
+        "title": "Infrastructure technologique européenne",
+        "description": "Adriana Sánchez Halleux coordonne des infrastructures européennes d'intelligence artificielle et de robotique agricole au sein d'AgroTechnoPôle / du consortium européen AgrifoodTEF (30 M€ · Horizon Europe) en France.",
+        "cta": "AgroTechnoPôle · AgrifoodTEF",
         "link": ""
       }
     ]
   },
   "leadership": {
     "eyebrow": "Direction Exécutive",
-    "headline": "Direction directe assurée par Marcela Sánchez Vargas et Adriana Sánchez Halleux",
-    "subtitle": "Siège légal : Bogotá, Colombie · Associées résidant en Colombie, France et Canada.",
+    "headline": "Direction directe assurée par les associées fondatrices",
+    "subtitle": "Siège légal : Bogotá, Colombie · Associées fondatrices en Colombie et en France · Réseau d'équipe au Canada.",
     "ctaLabel": "Voir l'équipe et les spécialistes",
     "cards": [
       {
         "name": "Marcela Sánchez Vargas",
         "role": "Associée Fondatrice · Bogotá, Colombie",
-        "bio": "Formation en Mathématiques (UPN) et Master en Éducation Interculturelle (Alumna · Freie Universität Berlin). Ancienne Directrice Administrative du Centre d'Excellence Colombo-Allemand en Sciences Marines (CEMarin) et ancienne coordinatrice des conventions Europe & Amérique du Nord chez Colciencias. Intervenante au Horasis Global Summit 2026.",
+        "bio": "Dirige la stratégie bilatérale, la validation de partenaires locaux et la coordination institutionnelle entre la Colombie et l'Europe (DACH). Mathématicienne (UPN), Master (Freie Universität Berlin), intervenante Horasis 2026.",
         "linkedin": "https://www.linkedin.com/in/marcelasanchezintercultural/",
         "linkedinLabel": "LinkedIn →"
       },
       {
         "name": "Adriana Sánchez Halleux",
         "role": "Associée Fondatrice · Clermont-Ferrand, France",
-        "bio": "Ingénieure Agricole et Master de l'Universidad Nacional de Colombia. Coordinatrice de projets européens d'intelligence artificielle et de robotique agricole au sein d'AgroTechnoPôle / du consortium européen AgrifoodTEF (30 M€ · Horizon Europe) en France.",
+        "bio": "Dirige l'évaluation technique, l'accès à l'écosystème européen et la gouvernance de projets depuis la France. Ingénieure Agricole et Master (Universidad Nacional de Colombia).",
         "linkedin": "https://www.linkedin.com/in/adrianasancheztechforesight/",
         "linkedinLabel": "LinkedIn →"
       }

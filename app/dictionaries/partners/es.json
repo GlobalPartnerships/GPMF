@@ -80,6 +80,10 @@
       {
         "name": "Audiconed",
         "description": "Firma especializada en auditoría financiera y consultoría contable para empresas con operaciones internacionales."
+      },
+      {
+        "name": "ChileTec",
+        "description": "Asociación gremial de empresas tecnológicas de Chile con la que articulamos oportunidades del corredor tecnológico Chile–Colombia."
       }
     ]
   },

@@ -118,22 +118,6 @@
     "cases": [
       {
         "number": "N° 01",
-        "category": "Prior Track Record · Germany & Colombia",
-        "title": "Fiduciary management Germany & Colombia",
-        "description": "As Administrative Director of the Colombian-German Center of Excellence in Marine Sciences (CEMarin, prior executive role), Marcela Sánchez managed over €500,000 in German cooperation funds (DAAD and BMBF) across 7 consecutive years with zero audit findings, and coordinated the ColombiaCONNECT alliance (€1M).",
-        "cta": "Prior Executive Track Record",
-        "link": ""
-      },
-      {
-        "number": "N° 02",
-        "category": "Prior Track Record · France / Horizon Europe",
-        "title": "European technological infrastructure",
-        "description": "Adriana Sánchez Halleux coordinates European artificial intelligence and agricultural robotics infrastructure within AgroTechnoPôle / the European AgrifoodTEF consortium (€30M · Horizon Europe) in France.",
-        "cta": "AgroTechnoPôle · AgrifoodTEF",
-        "link": ""
-      },
-      {
-        "number": "N° 03",
         "category": "In-House Operation · GPMF S.A.S.",
         "title": "In-house operational lab (Casa Normandía)",
         "description": "Comprehensive structuring of our corporate hospitality operation in Bogotá: process standardization, strict regulatory and tax compliance (RNT, SIRE, DIAN), direct booking channel with digital concierge, and auditable financial governance.",
@@ -141,32 +125,40 @@
         "link": "https://globalpartnerships.github.io/casa-normandia/index.html"
       },
       {
-        "number": "N° 04",
-        "category": "Sector Case · GPMF S.A.S.",
-        "title": "Chile–Colombia corridor (Sector case)",
-        "description": "Operational field support in Colombia for a Chilean health-technology firm. Institutional references available upon formal request.",
-        "cta": "GPMF S.A.S.",
+        "number": "N° 02",
+        "category": "Prior Track Record · Germany & Colombia",
+        "title": "Fiduciary management Germany & Colombia",
+        "description": "As Administrative Director of the Colombian-German Center of Excellence in Marine Sciences (CEMarin, prior executive role), Marcela Sánchez managed over €500,000 in German cooperation funds (DAAD and BMBF) across 7 consecutive years with zero audit findings, and coordinated the ColombiaCONNECT alliance (€1M).",
+        "cta": "Prior Executive Track Record",
+        "link": ""
+      },
+      {
+        "number": "N° 03",
+        "category": "Prior Track Record · France / Horizon Europe",
+        "title": "European technological infrastructure",
+        "description": "Adriana Sánchez Halleux coordinates European artificial intelligence and agricultural robotics infrastructure within AgroTechnoPôle / the European AgrifoodTEF consortium (€30M · Horizon Europe) in France.",
+        "cta": "AgroTechnoPôle · AgrifoodTEF",
         "link": ""
       }
     ]
   },
   "leadership": {
     "eyebrow": "Executive Leadership",
-    "headline": "Direct leadership by Marcela Sánchez Vargas and Adriana Sánchez Halleux",
-    "subtitle": "Legal HQ: Bogotá, Colombia · Founding partners resident in Colombia, France, and Canada.",
+    "headline": "Direct leadership by founding partners",
+    "subtitle": "Legal HQ: Bogotá, Colombia · Founding partners in Colombia and France · Team network in Canada.",
     "ctaLabel": "View team & specialists",
     "cards": [
       {
         "name": "Marcela Sánchez Vargas",
         "role": "Founding Partner · Bogotá, Colombia",
-        "bio": "Background in Mathematics (UPN) and M.A. in Intercultural Education (Alumna · Freie Universität Berlin). Former Administrative Director of the Colombian-German Center of Excellence in Marine Sciences (CEMarin) and former Europe & North America agreements coordinator at Colciencias. Speaker at Horasis Global Summit 2026.",
+        "bio": "Leads bilateral strategy, local partner vetting, and institutional coordination across Colombia and DACH. Mathematician (UPN), M.A. Intercultural Education (Freie Universität Berlin), Horasis 2026 speaker.",
         "linkedin": "https://www.linkedin.com/in/marcelasanchezintercultural/",
         "linkedinLabel": "LinkedIn →"
       },
       {
         "name": "Adriana Sánchez Halleux",
         "role": "Founding Partner · Clermont-Ferrand, France",
-        "bio": "Agricultural Engineer and M.Sc. from Universidad Nacional de Colombia. Coordinator of European artificial intelligence and agricultural robotics projects within AgroTechnoPôle / the European AgrifoodTEF consortium (€30M · Horizon Europe) in France.",
+        "bio": "Leads technical evaluation, European ecosystem access, and project governance from France. Agricultural Engineer & M.Sc. (Universidad Nacional de Colombia).",
         "linkedin": "https://www.linkedin.com/in/adrianasancheztechforesight/",
         "linkedinLabel": "LinkedIn →"
       }
