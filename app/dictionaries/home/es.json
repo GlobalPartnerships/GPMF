@@ -108,7 +108,11 @@
         "title": "Cierre por Hitos",
         "description": "Entregamos documentación verificable, acuerdos estructurados y trazabilidad completa de cada hito."
       }
-    ]
+    ],
+    "quote": {
+      "text": "\"Marcela fue un pilar fundamental en la consolidación institucional y financiera de CEMarin. Su liderazgo se caracterizó por una combinación única de lógica matemática y visión estratégica. [...] Posee la visión y el dominio operativo necesarios para construir sistemas desde cero.\"",
+      "author": "— Andrés Fernando Osorio Arias, Ph.D. · Ex-Director Ejecutivo, CEMarin · Profesor Titular, Universidad Nacional de Colombia"
+    }
   },
   "caseStudies": {
     "eyebrow": "Trayectoria Verificable",

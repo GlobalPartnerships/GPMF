@@ -108,7 +108,11 @@
         "title": "Clôture par Jalons",
         "description": "Remise d'une documentation vérifiable, d'accords structurés et d'une traçabilité complète de chaque jalon."
       }
-    ]
+    ],
+    "quote": {
+      "text": "\"Marcela a été un pilier essentiel de la consolidation institutionnelle et financière de CEMarin. Son leadership s'est caractérisé par une combinaison unique de logique mathématique et de vision stratégique. [...] Elle possède la vision et la maîtrise opérationnelle nécessaires pour bâtir des systèmes à partir de zéro.\"",
+      "author": "— Andrés Fernando Osorio Arias, Ph.D. · Ancien Directeur Exécutif, CEMarin · Professeur Titulaire, Universidad Nacional de Colombia"
+    }
   },
   "caseStudies": {
     "eyebrow": "Parcours Vérifiable",
