@@ -4,6 +4,7 @@ import "./globals.css";
 import "flag-icons/css/flag-icons.css";
 import { Analytics } from "@vercel/analytics/react";
 import Script from "next/script"; 
+import { GoogleAnalytics } from "@next/third-parties/google";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const playfair = Playfair_Display({
@@ -39,6 +40,7 @@ export default function RootLayout({
     })(window, document, "clarity", "script", "zxpzknwqvj");
   `}
 </Script>
+<GoogleAnalytics gaId="G-2EZMBVJ1NR" />
       </body>
     </html>
   );
