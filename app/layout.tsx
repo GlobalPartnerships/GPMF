@@ -2,6 +2,7 @@ import { Inter, Playfair_Display, IM_Fell_Great_Primer_SC } from "next/font/goog
 import { Toaster } from "sonner";
 import "./globals.css";
 import "flag-icons/css/flag-icons.css";
+import { Analytics } from "@vercel/analytics/react";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const playfair = Playfair_Display({
@@ -27,6 +28,7 @@ export default function RootLayout({
       <body suppressHydrationWarning className="min-h-full flex flex-col bg-background text-foreground font-sans antialiased">
         {children}
         <Toaster position="bottom-center" duration={10000} richColors />
+        <Analytics />
       </body>
     </html>
   );
